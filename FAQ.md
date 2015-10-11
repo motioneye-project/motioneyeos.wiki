@@ -75,6 +75,10 @@ Also keep in mind that passwords are applied at boot so your new password will b
 
 motionEyeOS is not a general-purpose Linux distribution. You *can't* install packages like you do with a normal distro. If you need to further customize your setup, installing [motionEye](https://github.com/ccrisan/motioneye/) on a common distro is recommended.
 
+#### Why doesn't `sudo` work?
+
+motionEyeOS is not a general-purpose Linux distribution. If you want to run a command with `sudo`, you probably found it online and most likely it won't work on motionEyeOS. Moreover, `sudo` helps you run commands as `root`; if you have successfully logged in to a motionEyeOS shell, you already are `root`.
+
 #### Why do I get *Read-only file system* when trying to edit a file?
 
 Both the *boot* and the *root* partitions are mounted read-only to prevent filesystem corruption. If you want to make changes to a file on any of these two partitions, re-mount them as writable:
