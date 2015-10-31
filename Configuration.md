@@ -22,9 +22,3 @@ Movies and pictures taken by each camera can be browsed, previewed and downloade
 These pictures and movies recored by motionEyeOS are visible on the local network as well. Just look for your motionEyeOS system in your network in a Windows Explorer window or use the `smb://your_motion_pie/` URL if on Linux. The two shares, `sdcard` and `storage` represent the local SD card data partition and any other attached storage, respectively.
 
 You can access your files using an FTP as well, unless you have tweaked your system otherwise. Your motionEyeOS can be browsed using virtually any FTP client.
-
-### Recommended Settings
-
-It's painfully difficult to maintain a publicly editable wiki page with community-reported settings on Github; we currently use an issue for this purpose. Check out our [Recommended Settings](https://github.com/ccrisan/motioneyeos/issues/90) issue to see what others have chosen in their settings panels.
-
-If you wish to recommend your settings to others, feel free to add a comment to the issue. Screenshots are always welcomed.
