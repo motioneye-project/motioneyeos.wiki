@@ -1,11 +1,18 @@
 ### Topics:
 
+* [Hardware](#hardware)
 * [Options & Configuration](#options--configuration)
 * [Software Updates](#software-updates)
 * [Command Line & Shell Access](#command-line--shell-access)
 * [Various](#various)
 
 ***
+
+## Hardware
+
+#### Is there a list of supported cameras?
+
+Short answer: no. Long answer: normally all USB cameras that are supported on Linux (have a v4l driver) should work with motionEyeOS. Board-specific cameras (such as the Raspberry PI CSI camera) should also work.
 
 ## Options & Configuration 
 
