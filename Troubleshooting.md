@@ -1,17 +1,30 @@
 ### System Continuously Rebooting
 
-The system will reboot whenever something goes wrong (i.e. disconnected from network, software hangs or kernel crashes). This is accomplished using the hardware watchdog as well as software watch scripts. It is therefore possible that the system enter an indefinite reboot loop if, for example, the network is misconfigured. You can disable this behavior by turning off the *Network Link Watch* option in the *Expert Settings* section.
+The system will reboot whenever something goes wrong (i.e. disconnected from network, software hangs or kernel crashes). This is accomplished using the hardware watchdog as well as software watch scripts. It is therefore possible that the system enter an indefinite reboot loop if, for example, the network is misconfigured. You can disable the various software watching mechanism in the *Expert Settings* section.
 
 ### System Won't Boot
 
 Make sure:
+
 * you have used the OS image that is suitable for your board
 * you have extracted the gzipped OS image before writing it to the card
 * you use an SD card that is compatible with your board
 
 Before reporting an issue, you should:
+
 * try using another SD card (preferably a different model)
 * try "burning" images of other OSes that normally work on your device and see if that works
+
+### System Crashes
+
+Try:
+
+ * disabling all overclocking settings
+ * replacing your power supply unit with a more powerful one
+ * removing (or replacing) any USB devices (network adapters, cameras), as some buggy drivers may cause instability
+ * rewriting the OS image from scratch or replacing your SD card as it might have become corrupt or defective
+
+In addition to these pointers, you could also connect a monitor to your board and try to identify any suspicious output at the moment of the crash. If there's simply nothing you can do about the crash, you should collect the logs and [report an issue](https://github.com/ccrisan/motioneyeos/wiki/Reporting-An-Issue).
 
 ### Date & Time
 
