@@ -13,7 +13,7 @@
 ### Odroid C1
 
 * [board home page](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G141578608433)
-* latest version: [20151103](https://github.com/ccrisan/motioneyeos/releases/download/20151103/motioneyeos-raspberrypi-20151103.img.gz)
+* latest version: [20151103](https://github.com/ccrisan/motioneyeos/releases/download/20151103/motioneyeos-odroidc1-20151103.img.gz)
 * kernel: 3.10
 
 ### Raspberry PI (A, B, A+, B+ variants)
