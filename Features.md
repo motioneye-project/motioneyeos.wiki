@@ -7,6 +7,6 @@
 * **timelapse** movies
 * connects to your local network using **ethernet** or **wifi**
 * file storage on **SD card**, **USB drive** or **network SMB share**
-* uploading of media files to cloud storage services (Google Drive, Dropbox)
+* uploading of media files to cloud storage services (**Google Drive**, **Dropbox**)
 * media files are visible in the local network as **SMB shares**
 * media files can also be accessed through the built-in **FTP server** or **SFTP server**
