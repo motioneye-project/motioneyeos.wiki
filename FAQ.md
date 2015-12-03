@@ -36,7 +36,7 @@ In the *Video Streaming* section of the settings panel, you'll find a combo allo
 
 #### What should I do to have pictures attached to motion notification emails?
 
-Just enable still images and set *Capture Mode* to *Motion Triggered*.
+Just enable still images and set *Capture Mode* to *Motion Triggered*. Also make sure to configure *Attached Pictures Time Span* to a reasonable amount of seconds (5 to 30).
 
 ## Software Updates
 
