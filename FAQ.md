@@ -38,6 +38,12 @@ In the *Video Streaming* section of the settings panel, you'll find a combo allo
 
 Just enable still images and set *Capture Mode* to *Motion Triggered*. Also make sure to configure *Attached Pictures Time Span* to a reasonable amount of seconds (5 to 30).
 
+On slower systems you may see the following line showing up in logs:
+
+    [sendmail] ERROR: timeout waiting for the media listing process to finish
+
+If you see this message, clean up your media folder by removing older files; the media listing process will then have to deal with fewer files and will hopefully do its job in time.
+
 ## Software Updates
 
 #### How can I update my motionEyeOS setup to the latest version?
