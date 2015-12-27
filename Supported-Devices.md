@@ -16,7 +16,7 @@
 * latest version: [20151206](https://github.com/ccrisan/motioneyeos/releases/download/20151206/motioneyeos-odroidc1-20151206.img.gz)
 * kernel: 3.10
 
-### Raspberry PI (A, B, A+, B+ variants)
+### Raspberry PI (A, B, A+, B+, Zero variants)
 
 * [board home page](http://www.raspberrypi.org)
 * latest version: [20151206](https://github.com/ccrisan/motioneyeos/releases/download/20151206/motioneyeos-raspberrypi-20151206.img.gz)
