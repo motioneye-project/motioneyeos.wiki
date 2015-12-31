@@ -25,7 +25,7 @@ Then type in (or paste) the following contents, save and exit nano (Ctrl-O, Ente
     echo out > /sys/class/gpio/gpio$GPIO/direction
     echo 1 > /sys/class/gpio/gpio$GPIO/value
 
-Don't forget to make the script executable
+Don't forget to make the script executable:
 
     chmod +x /data/etc/light_on_1
 
@@ -46,6 +46,6 @@ Then type in (or paste) the following contents, save and exit nano (Ctrl-O, Ente
     TIMEOUT="5"
     curl -X $METHOD --connect-timeout $TIMEOUT "$URL" > /dev/null
 
-Don't forget to make the script executable
+Don't forget to make the script executable:
 
     chmod +x /data/etc/alarm_on_2
