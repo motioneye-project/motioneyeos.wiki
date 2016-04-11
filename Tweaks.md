@@ -2,8 +2,8 @@
 
 motionEyeOS uses three partitions:
 
-* a boot partition, FAT32, about 16M, mounted read-only at `/boot`
-* a root partition, EXT4, about 120M, mounted read-only at `/`
+* a boot partition, FAT32, about 20M, mounted read-only at `/boot`
+* a root partition, EXT4, about 180M, mounted read-only at `/`
 * a data partition, EXT4, fills up the entire remaining card space, mounted read-write at `/data`
 	
 The *boot* and *root* partitions are both overwritten when performing an update (except for the `/boot/config.txt` file which is preserved). Whenever you need to change something on either *root* or *boot* partitions, run the following commands to make them writable:
@@ -15,11 +15,13 @@ The *data* partition contains all the configuration files as well as media files
 
 ### Manually Editing Network Configuration
 
-There's no `/etc/network/interfaces` file. Networking is configured by `/etc/init.d/S35wifi` and `/etc/init.d/S40network`.
+There's no `/etc/network/interfaces` file. Networking is configured by a few init scripts at`/etc/init.d/`, using simple configuration files.
 
-The wifi script looks for `/data/etc/wpa_supplicant.conf`; if found, it's used to establish the wifi connection. If this file is absent, it looks for `/etc/wpa_supplicant.conf` (normally created by `writeimage.sh`) and it copies it over to `/data/etc/`, using it thereafter. If none of the files are present, wifi connection is skipped.
+The ethernet interface will be used if a link is detected (i.e. network cable plugged in). Otherwise the wired connection is skipped.
 
-The network script looks for `/data/etc/static_ip.conf`; if found, it's used for configuring the IP of the *first* connected interface (`wlan0`, `eth0` in this order). If this file is absent, it looks for `/etc/static_ip.conf` (normally created by `writeimage.sh`) and it copies it over to `/data/etc`, using it thereafter. If none of the files are present, all the connected interfaces are configured using *DHCP*.
+The wifi script `/etc/init.d/S35wifi` looks for `/data/etc/wpa_supplicant.conf`; if found, it's used to establish the wifi connection. If this file is absent, it looks for `/boot/wpa_supplicant.conf` and `/etc/wpa_supplicant.conf` (normally created by `writeimage.sh`), in this order, and copies it over to `/data/etc/`, using it thereafter. If none of the files are present, wifi connection is skipped.
+
+The network script `/etc/init.d/S40network` looks for `/data/etc/static_ip.conf`; if found, it's used for configuring the static IP of the *first* connected interface (`wlan0`, `eth0` in this order). If this file is absent, it looks for `/boot/static_ip.conf` and `/etc/static_ip.conf` (normally created by `writeimage.sh`), in this order, and copies it over to `/data/etc`, using it thereafter. If none of the files are present, all the connected interfaces are configured using *DHCP*.
 
 Here's an example of a `static_ip.conf` file:
 
@@ -29,7 +31,7 @@ Here's an example of a `static_ip.conf` file:
 
 ### Tweaking motionEye
 
-motionEye is installed at `/programs/motioneye`, on the *root* partition. After remounting the root partition read-write, you can edit `/programs/motioneye/settings.py` and its startup script, `/etc/init.d/S95motioneye`. If you want to override a setting and make it persistent across updates, add it to `/data/etc/motioneye.conf` (following the file format and syntax).
+motionEye is installed at `/programs/motioneye`, on the *root* partition. After remounting the root partition read-write, you can edit `/programs/motioneye/settings.py` and its startup script, `/etc/init.d/S85motioneye`. If you want to override a setting and make it persistent across updates, add it to `/data/etc/motioneye.conf` (following the file format and syntax).
 
 ### Tweaking motion
 
