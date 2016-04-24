@@ -41,7 +41,7 @@ Then type in (or paste) the following contents, save and exit nano (Ctrl-O, Ente
 
     #!/bin/bash
 
-    URL="http://192.168.1.123/webook/alarm/"
+    URL="http://192.168.1.123/webhook/alarm/"
     METHOD="POST"
     TIMEOUT="5"
     curl -X $METHOD --connect-timeout $TIMEOUT "$URL" > /dev/null
