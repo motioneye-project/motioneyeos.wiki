@@ -19,6 +19,6 @@ Most modern browsers, including the mobile ones, should work fine with the web i
 
 Movies and pictures taken by each camera can be browsed, previewed and downloaded using the media browser window which opens by clicking on the *pictures* or *movies* buttons.
 
-These pictures and movies recored by motionEyeOS are visible on the local network as well. Just look for your motionEyeOS system in your network in a Windows Explorer window or use the `smb://your_motion_pie/` URL if on Linux. The two shares, `sdcard` and `storage` represent the local SD card data partition and any other attached storage, respectively.
+These pictures and movies recored by motionEyeOS are visible on the local network as well. Just look for your motionEyeOS system in your network in a Windows Explorer window or use the `smb://your_motion_eye/` URL if on Linux. The two shares, `sdcard` and `storage` represent the local SD card data partition and any other attached storage, respectively.
 
 You can access your files using an FTP as well, unless you have tweaked your system otherwise. Your motionEyeOS can be browsed using virtually any FTP client.
