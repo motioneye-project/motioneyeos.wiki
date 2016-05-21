@@ -7,6 +7,7 @@
 * [[Configuration|Configuration]]
     * [[Usage Scenarios|Usage-Scenarios]]
     * [[Fast Network Camera|Fast-Network-Camera]]
+    * [[Slightly Higher Framerate|Slightly-Higher-Framerate]]
     * [[Action Buttons|Action-Buttons]]
     * [[Tweaks|Tweaks]]
 * [[FAQ|FAQ]]
