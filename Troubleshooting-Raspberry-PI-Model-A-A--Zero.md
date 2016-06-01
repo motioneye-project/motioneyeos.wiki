@@ -2,7 +2,7 @@ Models A, A+ and Zero have no wired Ethernet connector and thus it's impossible 
 
  * use [writeimage.sh](https://raw.githubusercontent.com/ccrisan/motioneyeos/master/writeimage.sh) with the `-n ssid:psk` argument (requires Linux or OSX)
  * use a model B to boot it, configure the wireless network in the settings panel and boot the SD card on your model A/A+/Zero
- * prepare a `wpa_supplicant.conf` file and place it on the boot partition of your SD card; here's how your  wpa_supplicant.conf file should look like:
+ * prepare a `wpa_supplicant.conf` file and place it on the boot partition of your SD card; here's what the file should look like:
 
         update_config=1
         ctrl_interface=/var/run/wpa_supplicant
