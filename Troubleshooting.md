@@ -2,7 +2,7 @@
 
 The system will reboot whenever something goes wrong (i.e. disconnected from network, software hangs or kernel crashes). This is accomplished using the hardware watchdog as well as software watch scripts. It is therefore possible that the system enter an indefinite reboot loop if, for example, the network is misconfigured. You can disable the various software watching mechanism in the *Expert Settings* section.
 
-Most of the reboot loops are caused by a WiFi configuration that is not working. If a wireless connection has been enabled and configured, motionEyeOS will refuse to successfully boot if it fails to connect to it. If you don't (or no longer) need a WiFi connection, disable it.
+Most of the reboot loops are caused by a WiFi configuration that is not working. If a wireless connection has been enabled and configured, motionEyeOS will refuse to successfully boot if it fails to connect to it. If you don't (or no longer) need a WiFi connection, disable it. See also [Wireless Connection Problems](#wireless-connection-problems).
 
 ### System Won't Boot
 
@@ -40,9 +40,12 @@ You can also log into your motionEyeOS using ssh or putty. It listens on the sta
 
 ### Wireless Connection Problems
 
-Make sure you have a WPA/WPA2-enabled wireless network; other security/encryption methods won't work with motionEyeOS.
+Make sure that:
 
-Check that you don't have extra spaces or tabs around the configured network name and key.
+ * you have a WPA/WPA2-enabled wireless network; other security/encryption methods won't work with motionEyeOS
+ * both the network name (aka *SSID*) and the passworkd (aka *PSK*) are correctly spelled; mind you that both are case-sensitive
+ * you don't have extra spaces or tabs around the configured network name and key
+ * the WiFi signal strength is good
 
 ### Network Shares
 
