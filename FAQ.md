@@ -1,10 +1,30 @@
 ### Topics:
 
 * [Hardware](#hardware)
+    * [Is there a list of supported cameras?](#is-there-a-list-of-supported-cameras)
+    * [Is there a list of supported WiFi adapters?](#is-there-a-list-of-supported-wifi-adapters)
 * [Options & Configuration](#options--configuration)
+    * [What are the default web UI credentials?](#what-are-the-default-web-ui-credentials)
+    * [What's the deal with *Snapshot URL*, *Streaming URL* and *Embed URL*?](#whats-the-deal-with-snapshot-url-streaming-url-and-embed-url)
+    * [How can I enable authentication for the MJPEG stream?](#how-can-i-enable-authentication-for-the-mjpeg-stream)
+    * [What should I do to have pictures attached to motion notification emails?](#what-should-i-do-to-have-pictures-attached-to-motion-notification-emails)
+    * [Why does system keep rebooting, in a loop?](#why-does-system-keep-rebooting-in-a-loop)
 * [Software Updates](#software-updates)
+    * [How can I update my motionEyeOS setup to the latest version?](#how-can-i-update-my-motioneyeos-setup-to-the-latest-version)
+    * [Where's my `Check` button for automatic updates?](#wheres-my-check-button-for-automatic-updates)
+    * [Will the automatic update preserve my settings?](#will-the-automatic-update-preserve-my-settings)
+    * [I have started the update process several minutes ago and it still hasn't finished. What should I do?](#i-have-started-the-update-process-several-minutes-ago-and-it-still-hasnt-finished-what-should-i-do)
+    * [The automatic update is not available for me or it failed to apply. What are my options?](#the-automatic-update-is-not-available-for-me-or-it-failed-to-apply-what-are-my-options)
+    * [I noticed a new version has been released. Why does my motionEyeOS say it's up-to-date?](#i-noticed-a-new-version-has-been-released-why-does-my-motioneyeos-say-its-up-to-date)
 * [Command Line & Shell Access](#command-line--shell-access)
+    * [How can I log in on SSH/TTY console?](#how-can-i-log-in-on-sshtty-console)
+    * [I can't seem to find `apt-get` or any other package manager. What gives?](#i-cant-seem-to-find-apt-get-or-any-other-package-manager-what-gives)
+    * [Why doesn't `sudo` work?](#why-doesnt-sudo-work)
+    * [Why do I get *Read-only file system* when trying to edit a file?](#why-do-i-get-read-only-file-system-when-trying-to-edit-a-file)
 * [Various](#various)
+    * [I am only getting white-on-black text on my monitor. Where is my UI?](#i-am-only-getting-white-on-black-text-on-my-monitor-where-is-my-ui)
+    * [How can I turn off the Raspberry PI's camera LED?](#how-can-i-turn-off-the-raspberry-pis-camera-led)
+    * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
 
 ***
 
@@ -12,7 +32,11 @@
 
 #### Is there a list of supported cameras?
 
-Short answer: no. Long answer: normally all USB cameras that are supported on Linux (have a v4l driver) should work with motionEyeOS. Board-specific cameras (such as the Raspberry PI CSI camera) should also work.
+Short answer: no. Long answer: normally all USB cameras that are supported on Linux (have a v4l driver) should work with motionEyeOS. Board-specific cameras (such as the Raspberry PI CSI camera) should also work. If you're on Raspberry PI, all cameras supported by Raspbian are supported by motionEyeOS as well.
+
+#### Is there a list of supported WiFi adapters?
+
+Short answer: no. Long answer: normally all WiFi adapters that are supported on Linux should work with motionEyeOS. If you're on Raspberry PI, all adapters supported by Raspbian are supported by motionEyeOS as well.
 
 ## Options & Configuration 
 
@@ -43,6 +67,10 @@ On slower systems you may see the following line showing up in logs:
     [sendmail] ERROR: timeout waiting for the media listing process to finish
 
 If you see this message, clean up your media folder by removing older files; the media listing process will then have to deal with fewer files and will hopefully do its job in time.
+
+#### Why does system keep rebooting, in a loop?
+
+See [[System Continuously Rebooting|Troubleshooting#system-continuously-rebooting]].
 
 ## Software Updates
 
