@@ -3,6 +3,7 @@
 * [Hardware](#hardware)
     * [Is there a list of supported cameras?](#is-there-a-list-of-supported-cameras)
     * [Is there a list of supported WiFi adapters?](#is-there-a-list-of-supported-wifi-adapters)
+    * [How can I turn off the Raspberry PI's camera LED?](#how-can-i-turn-off-the-raspberry-pis-camera-led)
 * [Options & Configuration](#options--configuration)
     * [What are the default web UI credentials?](#what-are-the-default-web-ui-credentials)
     * [What's the deal with *Snapshot URL*, *Streaming URL* and *Embed URL*?](#whats-the-deal-with-snapshot-url-streaming-url-and-embed-url)
@@ -23,7 +24,6 @@
     * [Why do I get *Read-only file system* when trying to edit a file?](#why-do-i-get-read-only-file-system-when-trying-to-edit-a-file)
 * [Various](#various)
     * [I am only getting white-on-black text on my monitor. Where is my UI?](#i-am-only-getting-white-on-black-text-on-my-monitor-where-is-my-ui)
-    * [How can I turn off the Raspberry PI's camera LED?](#how-can-i-turn-off-the-raspberry-pis-camera-led)
     * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
 
 ***
@@ -37,6 +37,10 @@ Short answer: no. Long answer: normally all USB cameras that are supported on Li
 #### Is there a list of supported WiFi adapters?
 
 Short answer: no. Long answer: normally all WiFi adapters that are supported on Linux should work with motionEyeOS. If you're on Raspberry PI, all adapters supported by Raspbian are supported by motionEyeOS as well.
+
+#### How can I turn off the Raspberry PI's camera LED?
+
+Just open the settings panel and, under the *Expert Settings* section, turn off the *Enable CSI Camera Led* option.
 
 ## Options & Configuration 
 
@@ -132,10 +136,6 @@ Both the *boot* and the *root* partitions are mounted read-only to prevent files
 #### I am only getting white-on-black text on my monitor. Where is my UI?
 
 motionEyeOS will never display anything beautiful on your monitor - it is meant to only be used from a web browser. The ugly text that appears on the monitor is actually useful when debugging. Most users should ignore it.
-
-#### How can I turn off the Raspberry PI's camera LED?
-
-Just open the settings panel and, under the *Expert Settings* section, turn off the *Enable CSI Camera Led* option.
 
 #### I want to report a bug or a feature request. How should I proceed about it?
 
