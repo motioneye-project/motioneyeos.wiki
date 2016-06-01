@@ -1,3 +1,16 @@
+
+* [System Continuously Rebooting](#system-continuously-rebooting)
+* [System Won't Boot](#system-wont-boot)
+* [System Crashes](#system-crashes)
+* [Date & Time](#date--time)
+* [Shell Access](#shell-access)
+* [Wireless Connection Problems](#wireless-connection-problems)
+* [Network Shares](#network-shares)
+* [Streaming Hangs When Using ZoneMinder](#streaming-hangs-when-using-zoneminder)
+
+
+***
+
 ### System Continuously Rebooting
 
 The system will reboot whenever something goes wrong (i.e. disconnected from network, software hangs or kernel crashes). This is accomplished using the hardware watchdog as well as software watch scripts. It is therefore possible that the system enter an indefinite reboot loop if, for example, the network is misconfigured. You can disable the various software watching mechanism in the *Expert Settings* section.
