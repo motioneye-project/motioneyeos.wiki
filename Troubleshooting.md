@@ -2,9 +2,11 @@
 
 The system will reboot whenever something goes wrong (i.e. disconnected from network, software hangs or kernel crashes). This is accomplished using the hardware watchdog as well as software watch scripts. It is therefore possible that the system enter an indefinite reboot loop if, for example, the network is misconfigured. You can disable the various software watching mechanism in the *Expert Settings* section.
 
+Most of the reboot loops are caused by a WiFi configuration that is not working. If a wireless connection has been enabled and configured, motionEyeOS will refuse to successfully boot if it fails to connect to it. If you don't (or no longer) need a WiFi connection, disable it.
+
 ### System Won't Boot
 
-Make sure:
+Make sure that:
 
 * you have used the OS image that is suitable for your board
 * you have extracted the gzipped OS image before writing it to the card
