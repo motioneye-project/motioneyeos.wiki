@@ -24,6 +24,7 @@ Make sure that:
 * you have used the OS image that is suitable for your board
 * you have extracted the gzipped OS image before writing it to the card
 * you use an SD card that is compatible with your board
+* the system is indeed not booting by connecting a monitor and observing the output
 
 Before reporting an issue, you should:
 
