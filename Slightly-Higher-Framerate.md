@@ -21,9 +21,9 @@ In a nutshell, this works by performing the analysis on smaller frames (e.g. 320
 
 4. Add the following options to Extra Motion Options:
 
-        `stream_secondary on` - enables the secondary JPEG buffer
-        `mmalcam_name vc.ril.camera` - enables the use of the MMAL interface (instead of the V4L2 one)
-        `mmalcam_secondary_buffer_jpeg 20` - enables GPU-assisted JPEG encoding and sets the JPEG quality to 20
-        `mmalcam_secondary_buffer_upscale 4` - determines the scaling factor for the secondary JPEG buffer
+    * `stream_secondary on` - enables the secondary JPEG buffer
+    * `mmalcam_name vc.ril.camera` - enables the use of the MMAL interface (instead of the V4L2 one)
+    * `mmalcam_secondary_buffer_jpeg 20` - enables GPU-assisted JPEG encoding and sets the JPEG quality to 20
+    * `mmalcam_secondary_buffer_upscale 4` - determines the scaling factor for the secondary JPEG buffer
 
 5. Using a value of 4 for `mmalcam_secondary_buffer_upscale` will generate a stream with a resolution of 1280x960.
