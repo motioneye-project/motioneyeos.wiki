@@ -14,6 +14,6 @@
 * [[Reporting An Issue|Reporting-An-Issue]]
 * [[Known Issues|Known-Issues]]
 * [[Troubleshooting|Troubleshooting]]
-    * [[Raspberry PI Model A|Troubleshooting-Raspberry-PI-Model-A]]
+    * [[Raspberry PI Model A (Plus) And Zero|Troubleshooting-Raspberry-PI-Models-A-(Plus)-And-Zero]]
 * [[Roadmap|Roadmap]]
 * [[Building From Source|Building-From-Source]]
