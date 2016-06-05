@@ -1,7 +1,3 @@
-### Cubietruck ###
-
-* The watchdog doesn't actually reboot the system when hanging.
-
 ### Odroid C1 ###
 
 * Device will sometimes simply not boot. The S805 fails for some reason to fetch the bootloader from the micro SD card. If you watch the serial output, you'll notice that it hangs after printing:
