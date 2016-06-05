@@ -9,21 +9,24 @@ In a nutshell, this works by performing the analysis on smaller frames (e.g. 320
  * This only works with a Raspberry PI board (any version and model).
  * You must use one single camera which is a Raspberry PI CSI camera (any version and model).
  * You'll lose the text overlay.
+ * You'll lose the brightness/contrast/saturation controls.
  * Movies will be created using the small resolution.
 
 ### Configuration
 
-1. Make sure you have one single camera connected and that it's a CSI camera. In this scenario, motionEyeOS will automatically use the `motion-mmal` binary.
+1. Make sure you have one single camera connected and that it's a CSI camera.
 
-2. Make sure you don't have the Fast Network Camera enabled.
+2. Make sure you *don't* have the Fast Network Camera enabled.
 
-3. Set your camera device resolution to some low values (e.g. 320x240).
+3. In the settings panel, in the *Expert Settings* section, set the *Motion Binary* option to `/usr/bin/motion-mmal`. This will tell motionEye to use the special MMAL version of the motion daemon.
 
-4. Add the following options to Extra Motion Options:
+4. Set your camera device resolution to some low values (e.g. 320x240).
+
+5. Add the following options to Extra Motion Options:
 
     * `stream_secondary on` - enables the secondary JPEG buffer
     * `mmalcam_name vc.ril.camera` - enables the use of the MMAL interface (instead of the V4L2 one)
     * `mmalcam_secondary_buffer_jpeg 20` - enables GPU-assisted JPEG encoding and sets the JPEG quality to 20
     * `mmalcam_secondary_buffer_upscale 4` - determines the scaling factor for the secondary JPEG buffer
 
-5. Using a value of 4 for `mmalcam_secondary_buffer_upscale` will generate a stream with a resolution of 1280x960.
+6. Using a value of 4 for `mmalcam_secondary_buffer_upscale` will generate a stream with a resolution of 1280x960.
