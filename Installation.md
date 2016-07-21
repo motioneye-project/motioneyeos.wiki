@@ -14,7 +14,7 @@ All releases are available from [here](https://github.com/ccrisan/motioneyeos/re
 
     You can preconfigure a wireless network connection:
 
-        ./writeimage.sh -d /dev/mmcblk0 -i "/path/to/motioneyeos.img" -n "yournet:yourkey"
+        ./writeimage.sh -d /dev/mmcblk0 -i "/path/to/motioneyeos.img" -n 'yournet:yourkey'
 
     If you prefer a static IP instead of DHCP, just run the following command:
 
