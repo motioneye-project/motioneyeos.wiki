@@ -106,7 +106,7 @@ You can create a backup of your settings, so that you can restore them later if 
 
 #### I noticed a new version has been released. Why does my motionEyeOS say it's up-to-date?
 
-Either the new version is marked as *pre-release* (i.e. it still needs some testing before going stable) or the new version is simply not available for your board.
+Either the new version is marked as *pre-release* (i.e. it still needs some testing before going stable) or the new version is simply not available for your board. If you really want to upgrade to a pre-release, just turn *Enable Prereleases* on in *Expert Settings*.
 
 ## Command Line & Shell Access
 
