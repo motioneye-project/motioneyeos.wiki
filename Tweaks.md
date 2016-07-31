@@ -62,3 +62,5 @@ For example, the following line updates the IP address on [freedns.afraid.org](h
 ### Loading Custom Modules At Startup
 
 If you wish for a certain module to be loaded at startup (because for some reason it doesn't get loaded automatically, or because you need to supply extra arguments when loading it), you can simply create the file `/data/etc/modules` and add the module name, along with any optional arguments to it.
+
+Additionally, if you want to further customize the kernel modules on your system, you can create and add standard modprobe directives to the `/data/etc/modprobe.conf` file. For instance, blacklisting a module can be achieved by adding `blacklist <your-module>` to this file.
