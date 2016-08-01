@@ -60,6 +60,7 @@ Make sure that:
  * both the network name (aka *SSID*) and the passworkd (aka *PSK*) are correctly spelled; mind you that both are case-sensitive
  * you don't have extra spaces or tabs around the configured network name and key
  * the WiFi signal strength is good
+ * the PSU can supply enough current for the board as well as for all the peripherals
 
 ### Network Shares
 
