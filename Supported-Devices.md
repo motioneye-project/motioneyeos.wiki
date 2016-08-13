@@ -10,7 +10,7 @@
 * latest version: [20160705](https://github.com/ccrisan/motioneyeos/releases/download/20160705/motioneyeos-cubietruck-20160705.img.gz)
 * kernel: 4.4 (vanilla)
 
-### Odroid C1 (and C1+)
+### Odroid C1/C1+
 
 * [board home page](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G141578608433)
 * latest version: [20160705](https://github.com/ccrisan/motioneyeos/releases/download/20160705/motioneyeos-odroidc1-20160705.img.gz)
