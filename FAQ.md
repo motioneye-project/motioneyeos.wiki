@@ -141,7 +141,7 @@ Both the *boot* and the *root* partitions are mounted read-only to prevent files
 
 #### I am only getting white-on-black text on my monitor. Where is my UI?
 
-motionEyeOS will never display anything beautiful on your monitor - it is meant to only be used from a web browser. The ugly text that appears on the monitor is actually useful when debugging. Most users should ignore it.
+motionEyeOS will never display anything beautiful on your monitor - it is meant to only be used from a web browser. The ugly text that appears on the monitor is actually useful when debugging. Most users should ignore it and access the IP address of their motionEyeOS board from the browser.
 
 #### I want to report a bug or a feature request. How should I proceed about it?
 
