@@ -6,7 +6,7 @@ The file contains settings that affect the functioning of the entire operating s
 
 ## File Format
 
-This is a simple shell script whose content should contain only `name="value"` lines. The file is *sourced* from various init scripts.
+This is a simple shell script that should contain only `name="value"` lines. The file is *sourced* by various init scripts.
 
 ## Available Variables
 
