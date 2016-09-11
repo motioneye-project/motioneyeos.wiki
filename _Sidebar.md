@@ -11,6 +11,8 @@
     * [[Action Buttons|Action-Buttons]]
     * [[Tweaks|Tweaks]]
     * [[os.conf|os.conf]]
+    * [[date.conf|date.conf]]
+    * [[watch.conf|watch.conf]]
 * [[FAQ|FAQ]]
 * [[Reporting An Issue|Reporting-An-Issue]]
 * [[Known Issues|Known-Issues]]
