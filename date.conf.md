@@ -6,7 +6,7 @@ The file contains settings that control how the system time is updated.
 
 ## File Format
 
-This is a simple shell script whose content should contain only `name="value"` lines. The file is *sourced* by the date init script.
+This is a simple shell script that should contain only `name="value"` lines. The file is *sourced* by the date init script.
 
 ## Available Variables
 
