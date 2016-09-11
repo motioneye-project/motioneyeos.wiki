@@ -1,6 +1,6 @@
 ## os.conf
 
-The file can be found at `/data/etc/os.conf`. At first boot, it is created from the template file `/boot/os.conf`, if present, or otherwise from `/etc/os.conf`.
+The file can be found at `/data/etc/os.conf`. At first boot, it is created from the template file `/boot/os.conf`, if present, or otherwise from [`/etc/os.conf`](https://github.com/ccrisan/motioneyeos/blob/master/board/common/overlay/etc/os.conf).
 
 ## File Format
 
