@@ -10,6 +10,7 @@
     * [[Slightly Higher Framerate|Slightly-Higher-Framerate]]
     * [[Action Buttons|Action-Buttons]]
     * [[Tweaks|Tweaks]]
+    * [[os.conf|os.conf]]
 * [[FAQ|FAQ]]
 * [[Reporting An Issue|Reporting-An-Issue]]
 * [[Known Issues|Known-Issues]]
