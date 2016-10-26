@@ -11,6 +11,7 @@
     * [[Action Buttons|Action-Buttons]]
     * [[Tweaks|Tweaks]]
     * [[date.conf|date.conf]]
+    * [[modules|modules]]
     * [[os.conf|os.conf]]
     * [[static_ip.conf|static_ip.conf]]
     * [[watch.conf|watch.conf]]
