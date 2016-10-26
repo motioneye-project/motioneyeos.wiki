@@ -37,3 +37,7 @@ Determines the name of the mobile network (modem) interface. Defaults to `ppp0`.
 ##### `os_networkless`
 
 When `true`, the system won't start any services that depend on (require) a network connection. Defaults to `false`.
+
+##### `os_country`
+
+Represents the country and is currently used for selecting the wireless regulatory domain. The value must be given as an ISO3166 alpha2 (two letters) country code. Defaults to `US`.
