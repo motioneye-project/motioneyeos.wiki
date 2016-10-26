@@ -1,6 +1,6 @@
 ## File Location And Role
 
-The file lives at `/data/etc/modules`. It's not present by default and should be created by the user, if some kernel modules must be manually loaded. The file is used to extend the existing system variant [`/etc/modules`][https://github.com/ccrisan/motioneyeos/blob/master/board/common/overlay/etc/modules].
+The file lives at `/data/etc/modules`. It's not present by default and should be created by the user, if some kernel modules must be manually loaded. The file is used to extend the existing system variant [`/etc/modules`](https://github.com/ccrisan/motioneyeos/blob/master/board/common/overlay/etc/modules).
 
 ## File Format
 
