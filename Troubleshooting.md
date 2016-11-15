@@ -57,6 +57,7 @@ You can also log into your motionEyeOS using ssh or putty. It listens on the sta
 Make sure that:
 
  * you have a WPA/WPA2-enabled wireless network; other security/encryption methods won't work with motionEyeOS
+ * the WiFI channel used by your AP is between 1 and 12; other channels may not be supported by your adapter/country
  * both the network name (aka *SSID*) and the passworkd (aka *PSK*) are correctly spelled; mind you that both are case-sensitive
  * you don't have extra spaces or tabs around the configured network name and key
  * the WiFi signal strength is good
