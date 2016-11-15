@@ -5,6 +5,7 @@
     * [Is there a list of supported cameras?](#is-there-a-list-of-supported-cameras)
     * [Is there a list of supported WiFi adapters?](#is-there-a-list-of-supported-wifi-adapters)
     * [How can I turn off the Raspberry PI's camera LED?](#how-can-i-turn-off-the-raspberry-pis-camera-led)
+    * [Why doesn't the LED option work?](#why-doesnt-the-led-option-work)
     * [How can I run motionEyeOS without a network connection?](#how-can-i-run-motioneyeos-without-a-network-connection)
 * [Options & Configuration](#options--configuration)
     * [What are the default web UI credentials?](#what-are-the-default-web-ui-credentials)
@@ -43,6 +44,10 @@ Short answer: no. Long answer: normally all WiFi adapters that are supported on 
 #### How can I turn off the Raspberry PI's camera LED?
 
 Just open the settings panel and, under the *Expert Settings* section, turn off the *Enable CSI Camera Led* option.
+
+#### Why doesn't the LED option work?
+
+The LED option only works for Raspberry PI boards equipped with first generation official/genuine CSI camera modules.
 
 #### How can I run motionEyeOS without a network connection?
 
