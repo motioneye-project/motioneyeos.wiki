@@ -88,7 +88,7 @@ If you see this message, clean up your media folder by removing older files; the
 
 See [[System Continuously Rebooting|Troubleshooting#system-continuously-rebooting]].
 
-#### How can I recover/reset my admin password?
+#### How can I recover/reset the admin password?
 
 Unfortunately there's no easy way to recover or reset your admin password. You'll need a computer running Linux and capable of mounting your ext4 partition from the SD card. Identify the data partition (normally the largest one) and look for the file `/etc/motion.conf`. Just clear out the value at the end of the line starting with `# @admin_password`.
 
