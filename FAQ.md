@@ -14,7 +14,7 @@
     * [What should I do to have pictures attached to motion notification emails?](#what-should-i-do-to-have-pictures-attached-to-motion-notification-emails)
     * [Why does system keep rebooting, in a loop?](#why-does-system-keep-rebooting-in-a-loop)
     * [How can I recover/reset the admin password?](#how-can-i-recoverreset-the-admin-password)
-    * [How can I make motionEyeOS save more than one picture in a second](how-can-i-make-motioneyeos-save-more-than-one-picture-in-a-second)
+    * [How can I make motionEyeOS save more than one picture in a second?](how-can-i-make-motioneyeos-save-more-than-one-picture-in-a-second)
 * [Software Updates](#software-updates)
     * [How can I update my motionEyeOS setup to the latest version?](#how-can-i-update-my-motioneyeos-setup-to-the-latest-version)
     * [Where's my `Check` button for automatic updates?](#wheres-my-check-button-for-automatic-updates)
