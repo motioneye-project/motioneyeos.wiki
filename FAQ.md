@@ -14,6 +14,7 @@
     * [What should I do to have pictures attached to motion notification emails?](#what-should-i-do-to-have-pictures-attached-to-motion-notification-emails)
     * [Why does system keep rebooting, in a loop?](#why-does-system-keep-rebooting-in-a-loop)
     * [How can I recover/reset the admin password?](#how-can-i-recoverreset-the-admin-password)
+    * [How can I make motionEyeOS save more than one picture in a second][how-can-i-make-motioneyeos-save-more-than-one-picture-in-a-second]
 * [Software Updates](#software-updates)
     * [How can I update my motionEyeOS setup to the latest version?](#how-can-i-update-my-motioneyeos-setup-to-the-latest-version)
     * [Where's my `Check` button for automatic updates?](#wheres-my-check-button-for-automatic-updates)
@@ -91,6 +92,10 @@ See [[System Continuously Rebooting|Troubleshooting#system-continuously-rebootin
 #### How can I recover/reset the admin password?
 
 Unfortunately there's no easy way to recover or reset your admin password. You'll need a computer running Linux and capable of mounting your ext4 partition from the SD card. Identify the data partition (normally the largest one) and look for the file `/etc/motion.conf`. Just clear out the value at the end of the line starting with `# @admin_password`.
+
+#### How can I make motionEyeOS save more than one picture in a second
+
+The default file name pattern used when creating pictures is `%Y-%m-%d/%H-%M-%S`. This pattern generates the same file name for all pictures created within a second. If you want all the pictures that are generated within a second, just modify the pattern so that it contains `%q`, which is the frame number inside each second (e.g. `%Y-%m-%d/%H-%M-%S-%q`).
 
 ## Software Updates
 
