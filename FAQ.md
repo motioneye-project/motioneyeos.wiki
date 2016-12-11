@@ -1,105 +1,163 @@
 
-### Topics
+### Topics:
 
- * [Partition Layout](#partition-layout)
- * [Manually Editing Network Configuration](#manually-editing-network-configuration)
- * [Tweaking motionEye](#tweaking-motioneye)
- * [Tweaking motion](#tweaking-motion)
- * [Adding Custom Startup Commands](#adding-custom-startup-commands)
- * [Running Commands At Regular Intervals (Cron Support)](#running-commands-at-regular-intervals-cron-support)
- * [Loading Custom Modules At Startup](#loading-custom-modules-at-startup)
- * [Adding A RTC Module](#adding-a-rtc-module)
+* [Hardware](#hardware)
+    * [Is there a list of supported cameras?](#is-there-a-list-of-supported-cameras)
+    * [Is there a list of supported WiFi adapters?](#is-there-a-list-of-supported-wifi-adapters)
+    * [How can I turn off the Raspberry PI's camera LED?](#how-can-i-turn-off-the-raspberry-pis-camera-led)
+    * [Why doesn't the LED option work?](#why-doesnt-the-led-option-work)
+    * [How can I run motionEyeOS without a network connection?](#how-can-i-run-motioneyeos-without-a-network-connection)
+* [Options & Configuration](#options--configuration)
+    * [What are the default web UI credentials?](#what-are-the-default-web-ui-credentials)
+    * [What's the deal with *Snapshot URL*, *Streaming URL* and *Embed URL*?](#whats-the-deal-with-snapshot-url-streaming-url-and-embed-url)
+    * [How can I enable authentication for the MJPEG stream?](#how-can-i-enable-authentication-for-the-mjpeg-stream)
+    * [What should I do to have pictures attached to motion notification emails?](#what-should-i-do-to-have-pictures-attached-to-motion-notification-emails)
+    * [Why does system keep rebooting, in a loop?](#why-does-system-keep-rebooting-in-a-loop)
+    * [How can I recover/reset the admin password?](#how-can-i-recoverreset-the-admin-password)
+    * [How can I make motionEyeOS save more than one picture in a second?](#how-can-i-make-motioneyeos-save-more-than-one-picture-in-a-second)
+* [Software Updates](#software-updates)
+    * [How can I update my motionEyeOS setup to the latest version?](#how-can-i-update-my-motioneyeos-setup-to-the-latest-version)
+    * [Where's my `Check` button for automatic updates?](#wheres-my-check-button-for-automatic-updates)
+    * [Will the automatic update preserve my settings?](#will-the-automatic-update-preserve-my-settings)
+    * [I have started the update process several minutes ago and it still hasn't finished. What should I do?](#i-have-started-the-update-process-several-minutes-ago-and-it-still-hasnt-finished-what-should-i-do)
+    * [The automatic update is not available for me or it failed to apply. What are my options?](#the-automatic-update-is-not-available-for-me-or-it-failed-to-apply-what-are-my-options)
+    * [I noticed a new version has been released. Why does my motionEyeOS say it's up-to-date?](#i-noticed-a-new-version-has-been-released-why-does-my-motioneyeos-say-its-up-to-date)
+* [Command Line & Shell Access](#command-line--shell-access)
+    * [How can I log in on SSH/TTY console?](#how-can-i-log-in-on-sshtty-console)
+    * [I can't seem to find `apt-get` or any other package manager. What gives?](#i-cant-seem-to-find-apt-get-or-any-other-package-manager-what-gives)
+    * [Why doesn't `sudo` work?](#why-doesnt-sudo-work)
+    * [Why do I get *Read-only file system* when trying to edit a file?](#why-do-i-get-read-only-file-system-when-trying-to-edit-a-file)
+* [Various](#various)
+    * [I am only getting white-on-black text on my monitor. Where is my UI?](#i-am-only-getting-white-on-black-text-on-my-monitor-where-is-my-ui)
+    * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
 
 ***
 
-### Partition Layout
+## Hardware
 
-motionEyeOS uses three partitions:
+#### Is there a list of supported cameras?
 
-* a boot partition, FAT32, about 20M, mounted read-only at `/boot`
-* a root partition, EXT4, about 180M, mounted read-only at `/`
-* a data partition, EXT4, fills up the entire remaining card space, mounted read-write at `/data`
-	
-The *boot* and *root* partitions are both overwritten when performing an update (except for the `/boot/config.txt` file which is preserved). Whenever you need to change something on either *root* or *boot* partitions, run the following commands to make them writable:
+Short answer: no. Long answer: normally all USB cameras that are supported on Linux (have a v4l driver) should work with motionEyeOS. Board-specific cameras (such as the Raspberry PI CSI camera) should also work. If you're on Raspberry PI, all cameras supported by Raspbian are supported by motionEyeOS as well.
 
-	mount -o remount,rw /
-	mount -o remount,rw /boot
+#### Is there a list of supported WiFi adapters?
 
-The *data* partition contains all the configuration files as well as media files (recorded movies and pictures taken). It is created and formatted at first boot. Wiping out the *data* partition is equivalent to a *factory reset*.
+Short answer: no. Long answer: normally all WiFi adapters that are supported on Linux should work with motionEyeOS. If you're on Raspberry PI, all adapters supported by Raspbian are supported by motionEyeOS as well.
 
-### Manually Editing Network Configuration
+#### How can I turn off the Raspberry PI's camera LED?
 
-There's no `/etc/network/interfaces` file. Networking is configured by a few init scripts at`/etc/init.d/`, using simple configuration files.
+Just open the settings panel and, under the *Expert Settings* section, turn off the *Enable CSI Camera Led* option.
 
-The ethernet interface will be used if a link is detected (i.e. network cable plugged in). Otherwise the wired connection is skipped.
+#### Why doesn't the LED option work?
 
-The wifi script `/etc/init.d/S35wifi` looks for `/data/etc/wpa_supplicant.conf`; if found, it's used to establish the wifi connection. If this file is absent, it looks for `/boot/wpa_supplicant.conf` and `/etc/wpa_supplicant.conf` (normally created by `writeimage.sh`), in this order, and copies it over to `/data/etc/`, using it thereafter. If none of the files are present, wifi connection is skipped.
+The LED option only works for Raspberry PI boards equipped with first generation official/genuine CSI camera modules.
 
-The network script `/etc/init.d/S40network` looks for `/data/etc/static_ip.conf`; if found, it's used for configuring the static IP of the *first* connected interface (`wlan0`, `eth0` in this order). If this file is absent, it looks for `/boot/static_ip.conf` and `/etc/static_ip.conf` (normally created by `writeimage.sh`), in this order, and copies it over to `/data/etc`, using it thereafter. If none of the files are present, all the connected interfaces are configured using *DHCP*.
+#### How can I run motionEyeOS without a network connection?
 
-Here's an example of a `static_ip.conf` file:
+In the settings panel and, under the *Expert Settings* section, turn off the *Network Link Watch* option.
 
-	static_ip="192.168.0.3/24"
-	static_gw="192.168.0.1"
-	static_dns="8.8.8.8"
+## Options & Configuration 
 
-### Tweaking motionEye
+#### What are the default web UI credentials?
 
-motionEye is installed at `/programs/motioneye`, on the *root* partition. After remounting the root partition read-write, you can edit `/programs/motioneye/settings.py` and its startup script, `/etc/init.d/S85motioneye`. If you want to override a setting and make it persistent across updates, add it to `/data/etc/motioneye.conf` (following the file format and syntax).
+Use `admin` with no password.
 
-### Tweaking motion
+#### What's the deal with *Snapshot URL*, *Streaming URL* and *Embed URL*?
 
-The main motion daemon is (re)started automatically by motionEye when required; it is not started at boot by any init script. The configuration files used by motions can be found at `/data/etc/motion.conf` and `/data/etc/thread-x.conf`, where `x` is the camera number (starting at 1).
+**Snapshot URL** serves *a single* JPEG file when requested. The served JPEG image is always the most recently captured frame. You can use this URL as the `src` attribute of an `<img>` HTML tag but keep in mind that *it won't update automatically*. You shouldn't use this unless you know what you are doing.
 
-You can make changes to these files as you please, but keep in mind that various options corresponding to the settings found in the UI settings panel will be overwritten when applying settings in the UI. However configuration variables that are not covered by the UI are left untouched when settings are applied.
+**Streaming URL** provides MJPEG streaming. It can be used as a source for other applications that deal with video streams and know how to handle MJPEGs, or it can be used as the `src` attribute of an `<img>` HTML tag.
 
-### Adding Custom Startup Commands
+Note: Internet Explorer doesn't support MJPEG streams at all; Chrome plays them nicely if they are part of a web page but won't display anything if the streaming URL is entered directly in the address bar.
 
-If you want motionEyeOS run some custom commands at boot, you can create the file `/data/etc/userinit.sh` and fill it up with your commands.
+**Embed URL** provides a complete standalone HTML document (i.e. web page) that can be opened in most modern browsers and that will refresh automatically. Think of it as the camera frame part of the UI without any surrounding elements. You can use this to embed the stream into another web page, using an `<iframe>` HTML tag.
 
-Make sure it does not block (terminate any blocking command with a `&` to run it in the background). Any output can be safely redirected to `/var/log/your_file`; the file will be persisted on the data partition, in the `log` directory. `echo`-ing will print to the console (and thus the line will appear in `/var/log/boot.log`).
+#### How can I enable authentication for the MJPEG stream?
 
-There's no need to add a shebang (i.e. `#!/bin/sh`) at the beginning of the file and there is no need to make it executable. It will be run with the `/bin/bash` interpreter anyway.
+In the *Video Streaming* section of the settings panel, you'll find a combo allowing you to choose an authentication mode. Use either *Basic* or *Digest*, depending on your application. The credentials are those configured for the surveillance user.
 
-### Running Commands At Regular Intervals (Cron Support)
+#### What should I do to have pictures attached to motion notification emails?
 
-If you need to run a certain command at regular intervals, you can use the builtin *cron* support. To configure *cron*, log in using SSH and run the following command:
+Just enable still images and set *Capture Mode* to *Motion Triggered*. Also make sure to configure *Attached Pictures Time Span* to a reasonable amount of seconds (5 to 30).
 
-    EDITOR=nano crontab -e
+On slower systems you may see the following line showing up in logs:
 
-The *crontab* file is initially empty. After adding your crontab lines, hit `Ctrl-O`, `Enter`, `Ctrl-X` to save and exit the editor. If you're not familiar with the crontab file format, see [cron configuration file](http://en.wikipedia.org/wiki/Cron#Configuration_file) on Wikipedia.
+    [sendmail] ERROR: timeout waiting for the media listing process to finish
 
-For example, the following line updates the IP address on [freedns.afraid.org](http://freedns.afraid.org) dynamic DNS service, every 5 minutes:
+If you see this message, clean up your media folder by removing older files; the media listing process will then have to deal with fewer files and will hopefully do its job in time.
 
-    3,8,13,18,23,28,33,38,43,48,53,58 * * * * sleep 20 ; wget -O - http://freedns.afraid.org/dynamic/update.php?Rry68SBhp93GbgzL7T57FEb6kK9djtvjXGTDEADBEEF= >> /var/log/dyndns.log 2>&1 &
+#### Why does system keep rebooting, in a loop?
 
-### Loading Custom Modules At Startup
+See [[System Continuously Rebooting|Troubleshooting#system-continuously-rebooting]].
 
-If you wish for a certain module to be loaded at startup (because for some reason it doesn't get loaded automatically, or because you need to supply extra arguments when loading it), you can simply create the file `/data/etc/modules` and add the module name, along with any optional arguments to it.
+#### How can I recover/reset the admin password?
 
-Additionally, if you want to further customize the kernel modules on your system, you can create and edit the `/data/etc/modprobe.conf` file, by adding standard *modprobe* directives to it. For instance, blacklisting a module can be achieved by adding `blacklist <your-module>` to this file.
+Unfortunately there's no easy way to recover or reset your admin password. You'll need a computer running Linux and capable of mounting your ext4 partition from the SD card. Identify the data partition (normally the largest one) and look for the file `/etc/motion.conf`. Just clear out the value at the end of the line starting with `# @admin_password`.
 
-### Adding A RTC Module
+#### How can I make motionEyeOS save more than one picture in a second
 
-These boards usually don't have an integrated real-time clock and therefore the system relies on NTP or HTTP to obtain the current date/time. However a RTC module can be connected to the I2C bus of the board. For a `DS1307` RTC module, follow these steps (you may need to adapt them for other modules):
+The default file name pattern used when creating pictures is `%Y-%m-%d/%H-%M-%S`. This pattern generates the same file name for all pictures created within a second. If you want all the pictures that are generated within a second, just modify the pattern so that it contains `%q`, which is the frame number inside each second (e.g. `%Y-%m-%d/%H-%M-%S-%q`).
 
- 1. Log in remotely via SSH/putty and create/edit the file `/data/etc/modules`:
- 
-        nano /data/etc/modules
-    
- 2. Add the following line, save and exit the editor:
- 
-        rtc-ds1307
+## Software Updates
 
- 3. Create/edit the file `/data/etc/userinit.sh`:
- 
-        nano /data/etc/userinit.sh
-    
- 4. Add the following lines, save and exit the editor:
- 
-        echo ds1307 0x68 > /sys/class/i2c-adapter/i2c-1/new_device
-        hwclock -s
+#### How can I update my motionEyeOS setup to the latest version?
 
- 5. Reboot:
+If you're lucky and you have motionEyeOS installed on one of the boards with automatic update support, you'll find a `Check` button next to the `Software Update` settings item, in the settings panel.
 
-        reboot
+The updating process is always started by you and is never done automatically. It will first check for new stable versions and, following your confirmation, it will download and apply the update.
+
+#### Where's my `Check` button for automatic updates?
+
+Currently, automatic updates are available only for the Raspberry PI and Raspberry PI 2 boards. If you don't see that button, you probably run motionEyeOS on another board.
+
+#### Will the automatic update preserve my settings?
+
+Yes, the automatic update process will preserve all of your settings and media files that are saved on the SD card.
+
+#### I have started the update process several minutes ago and it still hasn't finished. What should I do?
+
+The update process may take a considerable amount of time, being influenced by factors like your network connection's speed, the performance of your SD card, as well as the CPU speed. Expect it to be ready within 5 minutes, but don't interrupt it before a half an our.
+
+If after 30 minutes it still hasn't finished, chances are that something went wrong. You can either login and access the shell to inspect the `/var/log/motioneye.log` file to see what went wrong, or you can install the new version manually.
+
+#### The automatic update is not available for me or it failed to apply. What are my options?
+
+If you don't care about your previous settings and media files saved on the SD card, you can proceed with installing the new version from scratch. If you want to preserve your settings (and media files), you'll need to make a backup of your SD card's data partition (you'll probably need Linux for that), and restore it later, after you have manually installed the new version.
+
+You can create a backup of your settings, so that you can restore them later if you're forced to write the OS image from scratch.
+
+#### I noticed a new version has been released. Why does my motionEyeOS say it's up-to-date?
+
+Either the new version is marked as *pre-release* (i.e. it still needs some testing before going stable) or the new version is simply not available for your board. If you really want to upgrade to a pre-release, just turn *Enable Prereleases* on in *Expert Settings*.
+
+## Command Line & Shell Access
+
+#### How can I log in on SSH/TTY console?
+
+motionEyeOS listens on the standard port 22, if you want to use SSH. Use `root` or `admin` as username (`admin` is just an alias for `root`) and the password that you set for the administrator in the web UI. By default (when the administrator's password is empty), you won't be prompted for a password.
+
+Also keep in mind that passwords are applied at boot so your new password will be fully effective only after a reboot.
+
+#### I can't seem to find `apt-get` or any other package manager. What gives?
+
+motionEyeOS is not a general-purpose Linux distribution. You *can't* install packages like you do with a normal distro. If you need to further customize your setup, installing [motionEye](https://github.com/ccrisan/motioneye/) on a common distro is recommended.
+
+#### Why doesn't `sudo` work?
+
+motionEyeOS is not a general-purpose Linux distribution. If you want to run a command with `sudo`, you probably found it online and most likely it won't work on motionEyeOS. Moreover, `sudo` helps you run commands as `root`; if you have successfully logged in to a motionEyeOS shell, you already are `root`.
+
+#### Why do I get *Read-only file system* when trying to edit a file?
+
+Both the *boot* and the *root* partitions are mounted read-only to prevent filesystem corruption. If you want to make changes to a file on any of these two partitions, re-mount them as writable:
+
+    mount -o remount,rw /
+    mount -o remount,rw /boot
+
+## Various
+
+#### I am only getting white-on-black text on my monitor. Where is my UI?
+
+motionEyeOS will never display anything beautiful on your monitor - it is meant to only be used from a web browser. The ugly text that appears on the monitor is actually useful when debugging. Most users should ignore it and access the IP address of their motionEyeOS board from the browser.
+
+#### I want to report a bug or a feature request. How should I proceed about it?
+
+See [[Reporting An Issue|Reporting-An-Issue]].
