@@ -64,3 +64,28 @@ For example, the following line updates the IP address on [freedns.afraid.org](h
 If you wish for a certain module to be loaded at startup (because for some reason it doesn't get loaded automatically, or because you need to supply extra arguments when loading it), you can simply create the file `/data/etc/modules` and add the module name, along with any optional arguments to it.
 
 Additionally, if you want to further customize the kernel modules on your system, you can create and edit the `/data/etc/modprobe.conf` file, by adding standard *modprobe* directives to it. For instance, blacklisting a module can be achieved by adding `blacklist <your-module>` to this file.
+
+### Adding A RTC Module
+
+These boards usually don't have an integrated real-time clock and therefore the system relies on NTP or HTTP to obtain the current date/time. However a RTC module can be connected to the I2C bus of the board. For a `DS1307` RTC module, follow these steps (you may need to adapt them for other modules):
+
+ 1. Log in remotely via SSH/putty and create/edit the file `/data/etc/modules`:
+ 
+        nano /data/etc/modules
+    
+ 2. Add the following line, save and exit the editor:
+ 
+        rtc-ds1307
+
+ 3. Create/edit the file `/data/etc/userinit.sh`:
+ 
+        nano /data/etc/userinit.sh
+    
+ 4. Add the following lines, save and exit the editor:
+ 
+        echo ds1307 0x68 > /sys/class/i2c-adapter/i2c-1/new_device
+        hwclock -s
+
+ 5. Reboot:
+
+        reboot
