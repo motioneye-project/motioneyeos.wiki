@@ -7,6 +7,7 @@
     * [How can I turn off the Raspberry PI's camera LED?](#how-can-i-turn-off-the-raspberry-pis-camera-led)
     * [Why doesn't the LED option work?](#why-doesnt-the-led-option-work)
     * [How can I run motionEyeOS without a network connection?](#how-can-i-run-motioneyeos-without-a-network-connection)
+    * [Can motionEyeOS be ported to [insert-your-board-here]?](#can-motioneyeos-be-ported-to-insert-your-board-here)
 * [Options & Configuration](#options--configuration)
     * [What are the default web UI credentials?](#what-are-the-default-web-ui-credentials)
     * [What's the deal with *Snapshot URL*, *Streaming URL* and *Embed URL*?](#whats-the-deal-with-snapshot-url-streaming-url-and-embed-url)
@@ -28,7 +29,7 @@
     * [Why doesn't `sudo` work?](#why-doesnt-sudo-work)
     * [Why do I get *Read-only file system* when trying to edit a file?](#why-do-i-get-read-only-file-system-when-trying-to-edit-a-file)
 * [Various](#various)
-    * [I am only getting white-on-black text on my monitor. Where is my UI?](#i-am-only-getting-white-on-black-text-on-my-monitor-where-is-my-ui)
+    * [I am getting only white-on-black text on my monitor. Where is my UI?](#i-am-only-getting-white-on-black-text-on-my-monitor-where-is-my-ui)
     * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
 
 ***
@@ -54,6 +55,10 @@ The LED option only works for Raspberry PI boards equipped with first generation
 #### How can I run motionEyeOS without a network connection?
 
 In the settings panel and, under the *Expert Settings* section, turn off the *Network Link Watch* option.
+
+#### Can motionEyeOS be ported to [insert-your-board-here]?
+
+I don't buy boards just to port motionEyeOS on them. If you really want me to *try* to port motionEyeOS to your favorite board, feel free to send me one and I'll do my best to make motionEyeOS run on it. Also please note that I won't return it to you, given that once motionEyeOS is available for that platform, I'll use it to test new builds.
 
 ## Options & Configuration 
 
@@ -154,7 +159,7 @@ Both the *boot* and the *root* partitions are mounted read-only to prevent files
 
 ## Various
 
-#### I am only getting white-on-black text on my monitor. Where is my UI?
+#### I am getting only white-on-black text on my monitor. Where is my UI?
 
 motionEyeOS will never display anything beautiful on your monitor - it is meant to only be used from a web browser. The ugly text that appears on the monitor is actually useful when debugging. Most users should ignore it and access the IP address of their motionEyeOS board from the browser.
 
