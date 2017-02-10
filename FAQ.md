@@ -29,6 +29,7 @@
     * [Why doesn't `sudo` work?](#why-doesnt-sudo-work)
     * [Why do I get *Read-only file system* when trying to edit a file?](#why-do-i-get-read-only-file-system-when-trying-to-edit-a-file)
 * [Various](#various)
+    * [What ports do I have to open in my firewall?](#what-ports-do-i-have-to-open-in-my-firewall)
     * [I am getting only white-on-black text on my monitor. Where is my UI?](#i-am-only-getting-white-on-black-text-on-my-monitor-where-is-my-ui)
     * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
 
@@ -162,6 +163,15 @@ Both the *boot* and the *root* partitions are mounted read-only to prevent files
 #### I am getting only white-on-black text on my monitor. Where is my UI?
 
 motionEyeOS will never display anything beautiful on your monitor - it is meant to only be used from a web browser. The ugly text that appears on the monitor is actually useful when debugging. Most users should ignore it and access the IP address of their motionEyeOS board from the browser.
+
+#### What ports do I have to open in my firewall?
+
+motionEyeOS uses port 80 for its web user interface and this is enough for most users. You may however want to open the following ports as well:
+ * 808x for directly accessing the MJPEG stream of the camera number x (e.g. 8081 for your first/only camera)
+ * 22 for SSH/putty access
+ * 21 for FTP access
+
+Please keep in mind that it is not recommended to enable port forwarding from a public IP address to your motionEyeOS machine directly on these ports. Instead you should use some other ports (e.g. 8888 for the web user interface) and forward it internally to the actual port(e.g. 80). The reason is that port 80, as well as port 22, are subject to various attacks which, even if they fail, may slow down your motionEyeOS machine.
 
 #### I want to report a bug or a feature request. How should I proceed about it?
 
