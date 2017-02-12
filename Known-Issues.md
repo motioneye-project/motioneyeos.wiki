@@ -1,8 +1,7 @@
-### Odroid C1 ###
+### Unsupported WiFI Adapters ###
 
-* Device will sometimes simply not boot. The S805 fails for some reason to fetch the bootloader from the micro SD card. If you watch the serial output, you'll notice that it hangs after printing:
+Boards that come with a relatively old kernel versions (e.g. Odroids) don't have drivers for many WiFI adapters that are normally recognized and supported by Raspberry PIs.
 
-        QA5:A;SVN:B72;POC:17F;STS:0;BOOT:0;INIT:10;BOOT:1;
+### Banana PI Ethernet Issue ###
 
-    No fix has been found for this problem yet. The only workaround is to simply disconnect and reconnect the power supply.
-
+Recent versions of motionEyeOS for the Banana PI have an issue with the ethernet adapter, where the wired connection simply wouldn't work. Hopefully this will get fixed by upgrading to newer kernel versions.
