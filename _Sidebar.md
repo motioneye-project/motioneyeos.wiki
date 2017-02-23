@@ -17,6 +17,7 @@
     * [[static_ip.conf|static_ip.conf]]
     * [[watch.conf|watch.conf]]
 * [[FAQ|FAQ]]
+* [[How-Tos|How-Tos]]
 * [[Reporting An Issue|Reporting-An-Issue]]
 * [[Known Issues|Known-Issues]]
 * [[Troubleshooting|Troubleshooting]]
