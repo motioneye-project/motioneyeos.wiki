@@ -63,5 +63,3 @@ ln -s /data/output output
 
 That's it.  You can have it up and running in about five minutes and it seems to work without any
 unforeseen problems.
-
-***Modified on 11-20-2015 to incorporate changes suggested by Limeliz
