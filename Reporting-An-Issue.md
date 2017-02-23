@@ -1,3 +1,7 @@
+PLEASE DO CREATE ISSUES WHICH ARE NOT RELEVANT TO THIS PROJECT. 
+QUESTIONS LIKE "what is the best codec for video" or "Which is best Pi2 or Pi3" ARE NOT RELATED 
+TO THIS PROJECT AND SHOULD BE ASKED ELSWHERE e.g. ON RASPBERRY PI FORUMS.
+
 ### Issue Already Reported
 First of all, search through the [list of issues](https://github.com/ccrisan/motioneyeos/issues); someone else might have already reported your issue. If you found it, feel free to contribute to the issue with comments.
 
