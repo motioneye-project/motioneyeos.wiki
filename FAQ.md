@@ -31,7 +31,7 @@
 * [Various](#various)
     * [What ports do I have to open in my firewall?](#what-ports-do-i-have-to-open-in-my-firewall)
     * [I am getting only white-on-black text on my monitor. Where is my UI?](#i-am-only-getting-white-on-black-text-on-my-monitor-where-is-my-ui)
-    * [Unable to see Motioneye in windows explorer under Network]#unable-to-see-motioneye-in-windows-explorer-under-network
+    * [Unable to see Motioneye in windows explorer under Network](#unable-to-see-motioneye-in-windows-explorer-under-network)
     * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
 
 ***
