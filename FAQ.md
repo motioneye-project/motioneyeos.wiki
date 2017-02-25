@@ -173,6 +173,15 @@ motionEyeOS uses port 80 for its web user interface and this is enough for most 
 
 Please keep in mind that it is not recommended to enable port forwarding from a public IP address to your motionEyeOS machine directly on these ports. Instead you should use some other ports (e.g. 8888 for the web user interface) and forward it internally to the actual port(e.g. 80). The reason is that port 80, as well as port 22, are subject to various attacks which, even if they fail, may slow down your motionEyeOS machine.
 
+#### Unable to see Motioneye in windows explorer under Network
+
+If the two computers don't have the same workgroup, one might not see the other listed as expected. Try to access motioneye by using this IP address. 
+
+\\your_motion_eye_ip_address\ 
+
+This is nothing to do with Motioneye and is a basics of windows network troubleshooting. If it still does not work try google how to make your computers visible on windows network.
+
+
 #### I want to report a bug or a feature request. How should I proceed about it?
 
 See [[Reporting An Issue|Reporting-An-Issue]].
