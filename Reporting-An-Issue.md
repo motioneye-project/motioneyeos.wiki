@@ -1,6 +1,10 @@
-PLEASE DO CREATE ISSUES WHICH ARE NOT RELEVANT TO THIS PROJECT. 
-QUESTIONS LIKE "what is the best codec for video" or "Which is best Pi2 or Pi3" ARE NOT RELATED 
-TO THIS PROJECT AND SHOULD BE ASKED ELSWHERE e.g. ON RASPBERRY PI FORUMS.
+### Please don't create issues that are not relevant to this project
+
+If you think your problem is related to [motionEye] rather than to motionEyeOS, please consider the [motionEye Issue Tracker](https://github.com/ccrisan/motioneye/issues).
+
+If you think your problem is related to [motion] rather than to motionEye(OS), please consider the [Motion Project Issue Tracker](https://github.com/Motion-Project/motion/issues).
+
+If you're not sure about the nature of your problem or you think the community might help, please consider writing on the [motionEye Google Group](https://groups.google.com/forum/#!forum/motioneye).
 
 ### Issue Already Reported
 First of all, search through the [list of issues](https://github.com/ccrisan/motioneyeos/issues); someone else might have already reported your issue. If you found it, feel free to contribute to the issue with comments.
