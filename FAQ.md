@@ -178,7 +178,7 @@ Please keep in mind that it is not recommended to enable port forwarding from a 
 
 If the two computers don't have the same workgroup, one might not see the other listed as expected. Try to access motioneye by using this IP address. 
 
-\\your_motion_eye_ip_address\ 
+\\\\your_motion_eye_ip_address\ 
 
 This is nothing to do with Motioneye and is a basics of windows network troubleshooting. If it still does not work try google how to make your computers visible on windows network.
 
