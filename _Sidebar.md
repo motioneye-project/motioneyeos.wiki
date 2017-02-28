@@ -17,7 +17,7 @@
     * [[static_ip.conf|static_ip.conf]]
     * [[watch.conf|watch.conf]]
 * [[FAQ|FAQ]]
-* [[How-Tos|How-Tos]]
+* [[Howtos|Howtos]]
     * [[Synchronize with Google Drive|Synchronize with Google Drive]]
 * [[Reporting An Issue|Reporting-An-Issue]]
 * [[Known Issues|Known-Issues]]
