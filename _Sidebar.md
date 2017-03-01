@@ -19,6 +19,7 @@
 * [[FAQ|FAQ]]
 * [[Howtos|Howtos]]
     * [[Synchronize with Google Drive|Synchronize with Google Drive]]
+    * [[Turn off the LEDS|Turn Off LEDs]]
 * [[Reporting An Issue|Reporting-An-Issue]]
 * [[Known Issues|Known-Issues]]
 * [[Troubleshooting|Troubleshooting]]
