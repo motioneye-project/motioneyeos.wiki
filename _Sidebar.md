@@ -19,8 +19,9 @@
 * [[FAQ|FAQ]]
 * [[Howtos|Howtos]]
     * [[Synchronize with Google Drive|Synchronize with Google Drive]]
-    * [[Turn off the LEDS|Turn Off LEDs]]
+    * [[Turn off the LEDS|Turn Off LEDs]]Report Motion Issue
 * [[Reporting An Issue|Reporting-An-Issue]]
+    * [[Report Motion Issue|Report Motion Issue]]
 * [[Known Issues|Known-Issues]]
 * [[Troubleshooting|Troubleshooting]]
     * [[Raspberry PI Model A (Plus) And Zero|Troubleshooting-Raspberry-PI-Models-A-(Plus)-And-Zero]]
