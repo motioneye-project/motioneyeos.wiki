@@ -2,7 +2,7 @@
 
 If you think your problem is related to [motionEye] rather than to motionEyeOS, please consider the [motionEye Issue Tracker](https://github.com/ccrisan/motioneye/issues).
 
-If you think your problem is related to [motion] rather than to motionEye(OS), please consider the [Motion Project Issue Tracker](https://github.com/Motion-Project/motion/issues).
+If you think your problem is related to [motion] rather than to motionEye(OS), please consider the [Motion Project Issue Tracker](https://github.com/Motion-Project/motion/issues). See [[Report Motion Issue|Report Motion Issue]] before actually reporting the issue.
 
 If you're not sure about the nature of your problem or you think the community might help, please consider writing on the [motionEye Google Group](https://groups.google.com/forum/#!forum/motioneye).
 
