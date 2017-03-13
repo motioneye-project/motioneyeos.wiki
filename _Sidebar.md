@@ -19,7 +19,7 @@
 * [[FAQ|FAQ]]
 * [[Howtos|Howtos]]
     * [[Synchronize with Google Drive|Synchronize with Google Drive]]
-    * [[Turn off the LEDS|Turn Off LEDs]]Report Motion Issue
+    * [[Turn off the LEDS|Turn Off LEDs]]
 * [[Reporting An Issue|Reporting-An-Issue]]
     * [[Report Motion Issue|Report Motion Issue]]
 * [[Known Issues|Known-Issues]]
