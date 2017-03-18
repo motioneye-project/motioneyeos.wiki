@@ -34,4 +34,4 @@ Of course your motionEyeOS needs an IP address before you can communicate with i
 
 As soon as your motionEyeOS is ready it will listen on port 80 and present you a web user interface. To access it, enter the IP address of your board in the address bar of your browser. To find the address, connect to your router (most routers can display the addresses of all connected devices) and look for a device name beginning with "meye-". Alternatively, you can use a network scanner such as the free mobile app `Fing`.
 
-Click on the key icon on the upper-left side of the page to *switch user* to administrator. Use `admin` with no password when asked for credentials. Feel free to explore all the available configuration options.
+Click on the user icon on the upper-left side of the page to *switch user* to administrator. Use `admin` with no password when asked for credentials. Feel free to explore all the available configuration options.
