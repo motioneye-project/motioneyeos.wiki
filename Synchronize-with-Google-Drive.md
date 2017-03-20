@@ -1,4 +1,4 @@
-This how to was reported by one of the users via this issue https://github.com/ccrisan/motioneyeos/issues/4
+**This howto was reported by one of the users via this issue https://github.com/ccrisan/motioneyeos/issues/4. However as most of the Google Drive upload functionality is now built-in, this howto can be considered obsolete**.
 
 motionEyeOS is great, but having seen a number of requests for Google Drive functionality, I thought I should share how I got it working.  
 
