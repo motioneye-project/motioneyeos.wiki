@@ -31,7 +31,7 @@
 * [Various](#various)
     * [What ports do I have to open in my firewall?](#what-ports-do-i-have-to-open-in-my-firewall)
     * [I am getting only white-on-black text on my monitor. Where is my UI?](#i-am-only-getting-white-on-black-text-on-my-monitor-where-is-my-ui)
-    * [Unable to see Motioneye in windows explorer under Network](#unable-to-see-motioneye-in-windows-explorer-under-network)
+    * [Unable to see motionEyeOS in Windows Explorer under Network](#unable-to-see-motioneyeos-in-windows-explorer-under-network)
     * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
 
 ***
@@ -56,7 +56,7 @@ The LED option only works for Raspberry PI boards equipped with first generation
 
 #### How can I run motionEyeOS without a network connection?
 
-In the settings panel and, under the *Expert Settings* section, turn off the *Network Link Watch* option.
+Just edit `/data/etc/os.conf` and set the [`os_networkless`](https://github.com/ccrisan/motioneyeos/wiki/os.conf#os_networkless) variable to `true`. Your system will skip any network-dependent services at startup.
 
 #### Can motionEyeOS be ported to [insert-your-board-here]?
 
@@ -174,7 +174,7 @@ motionEyeOS uses port 80 for its web user interface and this is enough for most 
 
 Please keep in mind that it is not recommended to enable port forwarding from a public IP address to your motionEyeOS machine directly on these ports. Instead you should use some other ports (e.g. 8888 for the web user interface) and forward it internally to the actual port(e.g. 80). The reason is that port 80, as well as port 22, are subject to various attacks which, even if they fail, may slow down your motionEyeOS machine.
 
-#### Unable to see Motioneye in windows explorer under Network
+#### Unable to see motionEyeOS in Windows Explorer under Network
 
 If the two computers don't have the same workgroup, one might not see the other listed as expected. Try to access motioneye by using this IP address. 
 
