@@ -62,6 +62,7 @@ Make sure that:
  * you don't have extra spaces or tabs around the configured network name and key
  * the WiFi signal strength is good
  * the PSU can supply enough current for the board as well as for all the peripherals
+ * you don't try to access the unit using its wired (ethernet) IP address - the wireless interface receives a new IP address
 
 ### Network Shares
 
