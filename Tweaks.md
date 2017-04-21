@@ -98,6 +98,7 @@ These boards usually don't have an integrated real-time clock and therefore the 
  4. Add the following lines, save and exit the editor:
  
         echo ds1307 0x68 > /sys/class/i2c-adapter/i2c-1/new_device
+        sleep 5
         hwclock -s
 
  5. Reboot:
