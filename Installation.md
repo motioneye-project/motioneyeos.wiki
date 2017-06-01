@@ -22,6 +22,10 @@ All releases are available from [here](https://github.com/ccrisan/motioneyeos/re
 
     Any other image writing method should work, including using the Unix `dd` command.
 
+
+If you are having problems using writeimage.sh try using https://etcher.io/ as mentioned in [Issue #857](https://github.com/ccrisan/motioneyeos/issues/857)
+
+
 ### First Boot ###
 
 When booting a fresh image installation, a few initialization steps will take place and therefore the system won't be ready for about 1-2 minutes. *Please do not disconnect or reboot your board during these first two minutes!*. These steps are:
