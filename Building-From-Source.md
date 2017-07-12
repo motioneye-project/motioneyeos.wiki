@@ -11,11 +11,17 @@ If you want to compile the latest GIT version, you need a computer running Linux
 
         ./build.sh [board] xconfig
 
-4. build the image for your board (at some point you'll be prompted for your password to become root):
+4. build the OS for your board:
 
         ./build.sh [board]
 
-    If everything went well, you will find your freshly built image at `output/[board]/images/motioneyeos-[board].img`.
+    If everything went well, the last line in the build log should be *build successful*.
+
+5. build the OS image (at some point may be prompted for your password to become root):
+
+        ./build.sh [board] mkimage
+
+    You should now find your freshly built image at `output/[board]/images/motioneyeos-[board].img`.
 
 6. write the image file to your SD card using your preferred method (e.g. with `dd`, replacing `/dev/mmcblk0` with your SD card reader device):
 
