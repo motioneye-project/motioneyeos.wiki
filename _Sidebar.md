@@ -4,6 +4,7 @@
 * [[Supported Devices|Supported-Devices]]
 * [[Hardware Requirements|Hardware-Requirements]]
 * [[Installation|Installation]]
+    * [[Wifi Preconfiguration|Wifi Preconfiguration]]
 * [[Configuration|Configuration]]
     * [[Usage Scenarios|Usage-Scenarios]]
     * [[Fast Network Camera|Fast-Network-Camera]]
