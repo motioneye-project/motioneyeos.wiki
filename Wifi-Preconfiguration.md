@@ -1,3 +1,4 @@
+## From Windows
 Things you will need first:
 - [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/files/latest/download)
 - The [latest motioneyeos](https://github.com/ccrisan/motioneyeos/releases) image
@@ -47,3 +48,8 @@ Things you will need first:
 19. You can shut down the motioneye os remotely by select the advanced settings-->shutdown
 
 If you do not have a display attached to your zero, you can use nmap to scan your home network for any new devices / ip's.  Look for one labeled "(Raspberry Pi Foundation)"
+
+## From Linux
+1. Mount uSD card
+2. Copy the `wpa_supplicant.conf` file to `/boot`
+3. Unmount
