@@ -33,6 +33,8 @@
     * [I am getting only white-on-black text on my monitor. Where is my UI?](#i-am-only-getting-white-on-black-text-on-my-monitor-where-is-my-ui)
     * [Unable to see motionEyeOS in Windows Explorer under Network](#unable-to-see-motioneyeos-in-windows-explorer-under-network)
     * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
+    * [How do I overlay output from a command on the live image?](#how-do-i-overlay-output-from-a-command-eg-cpu-temp-on-the-live-image)
+
 
 ***
 
@@ -186,3 +188,6 @@ This is nothing to do with Motioneye and is a basics of windows network troubles
 #### I want to report a bug or a feature request. How should I proceed about it?
 
 See [[Reporting An Issue|Reporting-An-Issue]].
+
+#### How do I overlay output from a command (e.g. cpu temp) on the live image?
+It is possible to add a custom overlay text on the live image view (not saved images or movies). There is a description on how this cane be done on [https://github.com/ccrisan/motioneye/wiki/Monitoring-Commands](Motion's project page). Note that you will need to ssh into the motioneye box thus need to have some Linux skills.
