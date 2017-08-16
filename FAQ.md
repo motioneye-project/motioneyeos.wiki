@@ -92,7 +92,7 @@ On slower systems you may see the following line showing up in logs:
 
     [sendmail] ERROR: timeout waiting for the media listing process to finish
 
-If you see this message, clean up your media folder by removing older files; the media listing process will then have to deal with fewer files and will hopefully do its job in time.
+If you see this message, clean up your media folder by removing older files; the media listing process will then have to deal with fewer files and will hopefully do its job in time. You can get this message even on a class 10 micro SDHC card with 48MB/Sec transfer rate.
 
 #### Why does system keep rebooting, in a loop?
 
