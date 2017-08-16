@@ -190,4 +190,4 @@ This is nothing to do with Motioneye and is a basics of windows network troubles
 See [[Reporting An Issue|Reporting-An-Issue]].
 
 #### How do I overlay output from a command (e.g. cpu temp) on the live image?
-It is possible to add a custom overlay text on the live image view (not saved images or movies). There is a description on how this cane be done on [https://github.com/ccrisan/motioneye/wiki/Monitoring-Commands](Motion's project page). Note that you will need to ssh into the motioneye box thus need to have some Linux skills.
+It is possible to add a custom overlay text on the live image view (not saved images or movies). There is a description on how this cane be done on [Motion's project page](https://github.com/ccrisan/motioneye/wiki/Monitoring-Commands) Note that you will need to ssh into the motioneye box thus need to have some Linux skills.
