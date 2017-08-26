@@ -94,13 +94,15 @@ On slower systems you may see the following line showing up in logs:
 
 If you see this message, clean up your media folder by removing older files; the media listing process will then have to deal with fewer files and will hopefully do its job in time. You can get this message even on a class 10 micro SDHC card with 48MB/Sec transfer rate.
 
+Alternatively, you can edit your [motioneye.conf](https://github.com/ccrisan/motioneyeos/wiki/motioneye.conf) and increase the [list_media_timeout_email](https://github.com/ccrisan/motioneye/wiki/Configuration-File#list_media_timeout_email) setting to a larger value (e.g. `30` seconds).
+
 #### Why does system keep rebooting, in a loop?
 
 See [[System Continuously Rebooting|Troubleshooting#system-continuously-rebooting]].
 
 #### How can I recover/reset the admin password?
 
-Unfortunately there's no easy way to recover or reset your admin password. You'll need a computer running Linux and capable of mounting your ext4 partition from the SD card. Identify the data partition (normally the largest one) and look for the file `/etc/motion.conf`. Just clear out the value at the end of the line starting with `# @admin_password`.
+Unfortunately there's no easy way to recover or reset your admin password. You'll need a computer running Linux and capable of mounting your ext4 partition from the SD card. Identify the data partition (normally the largest one) and look for the file `/etc/motion.conf` (on a live system it's `/data/etc/motion.conf`). Just clear out the value at the end of the line starting with `# @admin_password`.
 
 #### How can I make motionEyeOS save more than one picture in a second
 
