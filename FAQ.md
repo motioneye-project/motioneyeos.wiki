@@ -199,4 +199,4 @@ No, you cannot. motionEyeOS is not a general purpose Linux distribution, but rat
 
 Your best option is to use [motionEye](https://github.com/ccrisan/motioneye/) on top of a general purpose Linux distro, on which you'll probably be able to install your favorite packages.
 
-If you really want your package to be part of motionEyeOS and you have the required skills, you could [build motionEyeOS from source](https://github.com/ccrisan/motioneyeos/wiki/Building-From-Source).
+If you really want your package to be part of motionEyeOS and you have the required skills, you could [build motionEyeOS from source](https://github.com/ccrisan/motioneyeos/wiki/Building-From-Source), after adding your package to the BuildRoot configuration.
