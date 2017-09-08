@@ -34,7 +34,7 @@
     * [Unable to see motionEyeOS in Windows Explorer under Network](#unable-to-see-motioneyeos-in-windows-explorer-under-network)
     * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
     * [How do I overlay output from a command (e.g. CPU temp) on the live image?](#how-do-i-overlay-output-from-a-command-eg-cpu-temp-on-the-live-image)
-    * [Can I install <some package>?](#can-i-install-some-package)
+    * [Can I install &lt;some package&gt;?](#can-i-install-some-package)
 
 ***
 
@@ -194,7 +194,7 @@ See [[Reporting An Issue|Reporting-An-Issue]].
 #### How do I overlay output from a command (e.g. CPU temp) on the live image?
 It is possible to add a custom overlay text on the live image view (not saved images or movies). There is a description on how this cane be done on [Motion's project page](https://github.com/ccrisan/motioneye/wiki/Monitoring-Commands) Note that you will need to ssh into the motionEyeOS box thus need to have some Linux skills.
 
-#### Can I install <some package>?
+#### Can I install &lt;some package&gt;?
 No, you cannot. motionEyeOS is not a general purpose Linux distribution, but rather a camera firmware. Moreover, its system partition is read-only and should not be modified.
 
 Your best option is to use [motionEye](https://github.com/ccrisan/motioneye/) on top of a general purpose Linux distro, on which you'll probably be able to install your favorite packages.
