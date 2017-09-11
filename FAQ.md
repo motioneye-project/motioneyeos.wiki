@@ -35,6 +35,7 @@
     * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
     * [How do I overlay output from a command (e.g. CPU temp) on the live image?](#how-do-i-overlay-output-from-a-command-eg-cpu-temp-on-the-live-image)
     * [Can I install &lt;some package&gt;?](#can-i-install-some-package)
+    * [Can I access motionEyeOS from the Internet?](can-i-access-motioneyeos-from-the-internet)
 
 ***
 
@@ -192,11 +193,23 @@ This is nothing to do with Motioneye and is a basics of windows network troubles
 See [[Reporting An Issue|Reporting-An-Issue]].
 
 #### How do I overlay output from a command (e.g. CPU temp) on the live image?
+
 It is possible to add a custom overlay text on the live image view (not saved images or movies). There is a description on how this cane be done on [Motion's project page](https://github.com/ccrisan/motioneye/wiki/Monitoring-Commands) Note that you will need to ssh into the motionEyeOS box thus need to have some Linux skills.
 
 #### Can I install &lt;some package&gt;?
+
 No, you cannot. motionEyeOS is not a general purpose Linux distribution, but rather a camera firmware. Moreover, its system partition is read-only and should not be modified.
 
 Your best option is to use [motionEye](https://github.com/ccrisan/motioneye/) on top of a general purpose Linux distro, on which you'll probably be able to install your favorite packages.
 
 If you really want your package to be part of motionEyeOS and you have the required skills, you could [build motionEyeOS from source](https://github.com/ccrisan/motioneyeos/wiki/Building-From-Source), after adding your package to the BuildRoot configuration.
+
+#### Can I access motionEyeOS from the Internet?
+
+Yes, but you'll need to:
+
+ * make sure you have a public (routable) IP address given by your ISP
+ * configure your router so that it forwards a (preferably random) TCP port to port 80 of your motionEyeOS's internal IP address
+ * set up a dynamic DNS service, if your public IP address is not fixed
+ 
+However these steps have nothing to do with motionEyeOS and apply to any other service that runs locally, on your private network.
