@@ -35,7 +35,7 @@
     * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
     * [How do I overlay output from a command (e.g. CPU temp) on the live image?](#how-do-i-overlay-output-from-a-command-eg-cpu-temp-on-the-live-image)
     * [Can I install &lt;some package&gt;?](#can-i-install-some-package)
-    * [Can I access motionEyeOS from the Internet?](can-i-access-motioneyeos-from-the-internet)
+    * [Can I access motionEyeOS from the Internet?](#can-i-access-motioneyeos-from-the-internet)
 
 ***
 
