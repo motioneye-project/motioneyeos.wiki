@@ -63,6 +63,8 @@ Make sure that:
  * the WiFi signal strength is good
  * the PSU can supply enough current for the board as well as for all the peripherals
  * you don't try to access the unit using its wired (ethernet) IP address - the wireless interface receives a new IP address
+   * look up the IP address from your router, although some routers may present no information or even wrong information. Ping the IP address to check whether device is reachable: `ping <device_IP_address>`.
+   * use network scanner like [Zenmap](https://nmap.org/zenmap/) to scan port 80 (or SSH port 22) on the local network. If the device is reachable on the network, it will show up in the list with default hostname of meye-XXXXXXXX.
 
 ### Network Shares
 
