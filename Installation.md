@@ -12,6 +12,8 @@ All releases are available from [here](https://github.com/ccrisan/motioneyeos/re
 
         ./writeimage.sh -d /dev/mmcblk0 -i "/path/to/motioneyeos.img"
 
+    **note**: specify the device path to the disk and not to some partition (e.g. `/dev/mmcblk0` instead of `/dev/mmcblk0p1`)
+
     You can preconfigure a wireless network connection:
 
         ./writeimage.sh -d /dev/mmcblk0 -i "/path/to/motioneyeos.img" -n 'yournet:yourkey'
