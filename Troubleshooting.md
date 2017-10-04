@@ -59,6 +59,7 @@ Make sure that:
  * you have a WPA/WPA2-enabled wireless network; other security/encryption methods won't work with motionEyeOS
  * the WiFI channel used by your AP is between 1 and 12; other channels may not be supported by your adapter/country
  * both the network name (aka *SSID*) and the passworkd (aka *PSK*) are correctly spelled; mind you that both are case-sensitive
+ * if your WiFi uses WPA2 with a hexadecimal network key, the key is no longer than 63 hex digits; while hex WPA2 keys can technically be up to 64 digits long, a hex key longer than 63 may cause a failure to connect
  * you don't have extra spaces or tabs around the configured network name and key
  * the WiFi signal strength is good
  * the PSU can supply enough current for the board as well as for all the peripherals
