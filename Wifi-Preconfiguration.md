@@ -1,3 +1,7 @@
+Preconfiguring wifi is useful for loading wifi credentials into a device that does not have an Ethernet port, like the Raspberry Pi Zero or Raspberry Pi Zero W.
+
+Wifi can only be preconfigured **_before_** the first time device boots i.e. `/boot/wpa_supplicant.conf` is only read **_once_** the first time device boots up. If you have booted the device with no `wpa_supplicant.conf` file or invalid `wpa_supplicant.conf` file, then you'll need to either reflash the SD card or overwrite the `/data/etc/wpa_supplicant.conf` file.
+
 ## From Windows
 Things you will need first:
 - [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/files/latest/download)
