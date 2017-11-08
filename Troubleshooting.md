@@ -57,6 +57,7 @@ You can also log into your motionEyeOS using ssh or putty. It listens on the sta
 Make sure that:
 
  * you have a WPA/WPA2-enabled wireless network; other security/encryption methods won't work with motionEyeOS
+ * your WiFI hardware/adapter on your device supports the wireless frequency of your network; Raspberry Pi Zero W only supports 2.4 GHz and will not connect to a 5 GHz channel.
  * the WiFI channel used by your AP is between 1 and 12; other channels may not be supported by your adapter/country
  * both the network name (aka *SSID*) and the passworkd (aka *PSK*) are correctly spelled; mind you that both are case-sensitive
  * if your WiFi uses WPA2 with a hexadecimal network key, the key is no longer than 63 hex digits; while hex WPA2 keys can technically be up to 64 digits long, a hex key longer than 63 may cause a failure to connect
