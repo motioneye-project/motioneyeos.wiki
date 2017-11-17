@@ -30,7 +30,7 @@
     * [Why do I get *Read-only file system* when trying to edit a file?](#why-do-i-get-read-only-file-system-when-trying-to-edit-a-file)
 * [Various](#various)
     * [What ports do I have to open in my firewall?](#what-ports-do-i-have-to-open-in-my-firewall)
-    * [I am getting only white-on-black text on my monitor. Where is my UI?](#i-am-only-getting-white-on-black-text-on-my-monitor-where-is-my-ui)
+    * [I am getting only white-on-black text on my monitor. Where is my UI?](#i-am-getting-only-white-on-black-text-on-my-monitor-where-is-my-ui)
     * [Unable to see motionEyeOS in Windows Explorer under Network](#unable-to-see-motioneyeos-in-windows-explorer-under-network)
     * [I want to report a bug or a feature request. How should I proceed about it?](#i-want-to-report-a-bug-or-a-feature-request-how-should-i-proceed-about-it)
     * [How do I overlay output from a command (e.g. CPU temp) on the live image?](#how-do-i-overlay-output-from-a-command-eg-cpu-temp-on-the-live-image)
