@@ -16,6 +16,7 @@
     * [Why does system keep rebooting, in a loop?](#why-does-system-keep-rebooting-in-a-loop)
     * [How can I recover/reset the admin password?](#how-can-i-recoverreset-the-admin-password)
     * [How can I make motionEyeOS save more than one picture in a second?](#how-can-i-make-motioneyeos-save-more-than-one-picture-in-a-second)
+    * [I get an error when trying to add my network camera. Is it supported?](i-get-an-error-when-trying-to-add-my-network-camera-is-it-supported)
 * [Software Updates](#software-updates)
     * [How can I update my motionEyeOS setup to the latest version?](#how-can-i-update-my-motioneyeos-setup-to-the-latest-version)
     * [Where's my `Check` button for automatic updates?](#wheres-my-check-button-for-automatic-updates)
@@ -108,6 +109,12 @@ Unfortunately there's no easy way to recover or reset your admin password. You'l
 #### How can I make motionEyeOS save more than one picture in a second
 
 The default file name pattern used when creating pictures is `%Y-%m-%d/%H-%M-%S`. This pattern generates the same file name for all pictures created within a second. If you want all the pictures that are generated within a second, just modify the pattern so that it contains `%q`, which is the frame number inside each second (e.g. `%Y-%m-%d/%H-%M-%S-%q`).
+
+#### I get an error when trying to add my network camera. Is it supported?
+
+Most network cameras available on the market can stream over MJPEG or RTSP. Both of these technologies are supported by motion (and in turn, by motionEye(OS)). Most users get an error when adding their netcams because they're supplying an URL that's not actually the streaming URL, but rather some URL that points to their netcam's web frontend, which is an HTML page.
+
+Unless your netcam has a well-written manual, your best bet is to Google for your camera model streaming URL. It often helps to look up your camera model on [www.ispyconnect.com](https://www.ispyconnect.com/sources.aspx) and try the URLs indicated there.
 
 ## Software Updates
 
