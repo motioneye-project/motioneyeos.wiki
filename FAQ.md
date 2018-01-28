@@ -16,7 +16,7 @@
     * [Why does system keep rebooting, in a loop?](#why-does-system-keep-rebooting-in-a-loop)
     * [How can I recover/reset the admin password?](#how-can-i-recoverreset-the-admin-password)
     * [How can I make motionEyeOS save more than one picture in a second?](#how-can-i-make-motioneyeos-save-more-than-one-picture-in-a-second)
-    * [I get an error when trying to add my network camera. Is it supported?](i-get-an-error-when-trying-to-add-my-network-camera-is-it-supported)
+    * [I get an error when trying to add my network camera. Is it supported?](#i-get-an-error-when-trying-to-add-my-network-camera-is-it-supported)
 * [Software Updates](#software-updates)
     * [How can I update my motionEyeOS setup to the latest version?](#how-can-i-update-my-motioneyeos-setup-to-the-latest-version)
     * [Where's my `Check` button for automatic updates?](#wheres-my-check-button-for-automatic-updates)
