@@ -154,8 +154,6 @@ Either the new version is marked as *pre-release* (i.e. it still needs some test
 
 motionEyeOS listens on the standard port 22, if you want to use SSH. Use `root` or `admin` as username (`admin` is just an alias for `root`) and the password that you set for the administrator in the web UI. By default (when the administrator's password is empty), you won't be prompted for a password.
 
-Also keep in mind that passwords are applied at boot so your new password will be fully effective only after a reboot.
-
 #### I can't seem to find `apt-get` or any other package manager. What gives?
 
 motionEyeOS is not a general-purpose Linux distribution. You *can't* install packages like you do with a normal distro. If you need to further customize your setup, installing [motionEye](https://github.com/ccrisan/motioneye/) on a common distro is recommended.
