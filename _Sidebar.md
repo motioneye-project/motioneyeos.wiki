@@ -9,6 +9,7 @@
     * [[Usage Scenarios|Usage-Scenarios]]
     * [[Fast Network Camera|Fast-Network-Camera]]
     * [[Action Buttons|Action-Buttons]]
+    * [[WiFi Access Point|WiFi-Access-Point]]
     * [[Tweaks|Tweaks]]
     * [[date.conf|date.conf]]
     * [[modprobe.conf|modprobe.conf]]
