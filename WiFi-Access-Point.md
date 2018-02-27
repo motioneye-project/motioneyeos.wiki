@@ -8,7 +8,8 @@ While having your setup behave as an access point may sound cool, keep in mind t
  * the WiFi signal strength is usually lower than what you normally get when using a proper access point
  * you can't use your WiFi adapter in both access point and client (station) mode at the same time
 
-#### Access Point Activation
+### Access Point Activation
+
 To activate the access point mode on your motionEyeOS you'll need to complete the following two steps:
 
 1. Enable `hostapd`
@@ -27,3 +28,23 @@ To activate the access point mode on your motionEyeOS you'll need to complete th
         hw_mode=g
         ieee80211n=1
         ieee80211ac=1
+
+2. Enable `dnsmasq`
+
+    The `dnsmasq` acts as a DHCP server, offering your connected clients an IP configuration. It is automatically started if you provide a `dnsmasq.conf` file. This needs to be placed on the boot partition **before the first boot**, as it will be copied on the data partition and used thereafter.
+
+    Following is a simple example of a dnsmasq configuration that will enable the DHCP server on the `wlan0` interface, offering IP addresses in the range of `192.168.27.50` to `192.168.27.150`, valid for 24 hours:
+
+        interface=wlan0
+        dhcp-range=192.168.27.50,192.168.27.150,24h
+        dhcp-leasefile=/data/dnsmasq.leases
+
+### More Reference
+
+The AP functionality is actually offered by [thingOS](https://github.com/ccrisan/thingos/). See also:
+
+ * [thingOS's WiFi Access Point](https://github.com/ccrisan/thingos/wiki/Batteries-Included#wifi-access-point)
+ * [thingOS's DHCP server](https://github.com/ccrisan/thingos/wiki/Batteries-Included#dhcp-server)
+ * [details on `hostapd.conf`](https://github.com/ccrisan/thingos/wiki/hostapd.conf)
+ * [details on `dnsmasq.conf`](https://github.com/ccrisan/thingos/wiki/dnsmasq.conf)
+ * [`os_networkless` setting in `os.conf`](https://github.com/ccrisan/thingos/wiki/os.conf#os_networkless)
