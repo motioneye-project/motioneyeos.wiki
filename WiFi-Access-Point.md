@@ -7,6 +7,7 @@ While having your setup behave as an access point may sound cool, keep in mind t
  * the connection is often unstable due to broken or experimental drivers
  * the WiFi signal strength is usually lower than what you normally get when using a proper access point
  * you can't use your WiFi adapter in both access point and client (station) mode at the same time
+ * motionEyeOS still needs a network connection to function well; if you really don't want/need one, set [`os_networkless`](https://github.com/ccrisan/thingos/wiki/os.conf#os_networkless) to `true`
 
 ### Access Point Activation
 
@@ -47,4 +48,3 @@ The AP functionality is actually offered by [thingOS](https://github.com/ccrisan
  * [thingOS's DHCP server](https://github.com/ccrisan/thingos/wiki/Batteries-Included#dhcp-server)
  * [details on `hostapd.conf`](https://github.com/ccrisan/thingos/wiki/hostapd.conf)
  * [details on `dnsmasq.conf`](https://github.com/ccrisan/thingos/wiki/dnsmasq.conf)
- * [`os_networkless` setting in `os.conf`](https://github.com/ccrisan/thingos/wiki/os.conf#os_networkless)
