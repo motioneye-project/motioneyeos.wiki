@@ -53,7 +53,7 @@
 * latest version: [20180224](https://github.com/ccrisan/motioneyeos/releases/download/20180224/motioneyeos-raspberrypi2-20180224.img.gz)
 * kernel: 4.9 (raspbian)
 
-### Raspberry PI 3
+### Raspberry PI 3 (B, Compute Module 3)
 
 * [board home page](http://www.raspberrypi.org)
 * latest version: [20180224](https://github.com/ccrisan/motioneyeos/releases/download/20180224/motioneyeos-raspberrypi3-20180224.img.gz)
