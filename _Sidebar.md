@@ -23,6 +23,7 @@
     * [[Synchronize with Google Drive|Synchronize with Google Drive]]
     * [[Turn off the LEDS|Turn Off LEDs]]
     * [[Set up a working schedule|Set up a working schedule]]
+    * [[SSH Client On motionEyeOS|SSH-Client-On-motionEyeOS]]
 * [[Reporting An Issue|Reporting-An-Issue]]
     * [[Report Motion Issue|Report Motion Issue]]
 * [[Known Issues|Known-Issues]]
