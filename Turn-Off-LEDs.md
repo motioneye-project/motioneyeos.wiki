@@ -18,6 +18,14 @@ For Raspberry Pi Zero:
     dtparam=act_led_trigger=none
     dtparam=act_led_activelow=on
 
+
+For Raspberry Pi 3B+:
+
+    # Disable the Ethernet LEDs.
+    dtparam=eth_led0=14
+    dtparam=eth_led1=14
+
+
 As mentioned in [Issue #184](https://github.com/ccrisan/motioneyeos/issues/184) and [Issue #832](https://github.com/ccrisan/motioneyeos/issues/832)
 
 Please note that the `boot` partition is mounted as _**read-only**_ by default. If you want to make changes to it, you'll have to remount it as read-write first.
