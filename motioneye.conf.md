@@ -1,6 +1,6 @@
 ## File Location And Role
 
-The file lives at `/data/etc/motioneye.conf`. At first boot, it is created from the template file `/boot/motioneye.conf`, if present, or otherwise from [`/etc/motioneye.conf`](https://github.com/ccrisan/motioneyeos/blob/master/board/common/overlay/etc/modprobe.d/modprobe.conf)
+The file lives at `/data/etc/motioneye.conf`. At first boot, it is created from the template file `/boot/motioneye.conf`, if present, or otherwise from [`/etc/motioneye.conf`](https://github.com/ccrisan/motioneyeos/blob/master/board/common/overlay/etc/motioneye.conf)
 
 ## File Format
 
