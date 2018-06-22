@@ -1,6 +1,6 @@
 ## File Location And Role
 
-The file lives at `/data/etc/modprobe.conf`. It's not present by default and should be created by the user, if some kernel modules must be loaded with custom parameters or they need to be blacklisted. The file is used to extend the existing system file [`/etc/modprobe.d/modprobe.conf`](https://github.com/ccrisan/motioneyeos/blob/master/board/common/overlay/etc/modprobe.d/modprobe.conf).
+The file lives at `/data/etc/modprobe.conf`. It's not present by default and should be created by the user, if some kernel modules must be loaded with custom parameters or they need to be blacklisted. The file is used to extend the existing system file [`/etc/modprobe.d/modprobe.conf`](https://github.com/ccrisan/motioneyeos/blob/master/board/common/overlay/etc/motioneye.conf).
 
 ## File Format
 
