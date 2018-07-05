@@ -7,6 +7,7 @@
 * [Wireless Connection Problems](#wireless-connection-problems)
 * [Network Shares](#network-shares)
 * [Streaming Hangs When Using ZoneMinder](#streaming-hangs-when-using-zoneminder)
+* [Firmware Upgrade Failure](#firmware-upgrade-failure)
 
 
 ***
@@ -88,3 +89,8 @@ When motionEyeOS is used as a network camera for ZoneMinder or any other applica
 When you use the motionEye web UI to check out your cameras, there's a builtin mechanism that detects stalled streams and restarts *motion*. Now, when you use ZoneMinder you probably don't even open the motionEye web UI and therefore the mechanism never kicks in.
 
 motionEyeOS has a simple workaround for this precise issue: there's a *Motion Keep-alive* option under the *Expert Settings* section in the settings panel. Simply enable this option and the motion hanging detection mechanism will be permanently on. This option is not enabled by default due to a small performance penalty.
+
+### Firmware Upgrade Failure
+
+The firmware compression format has changed since version 20180224 to accelerate the firmware upgrade process. If you are running older firmware version and have difficulty upgrading to the latest version, you will have to manually upgrade to version 20180224 first by running `fwupdate upgrade 20180224` command, then you will be able to upgrade automatically to the latest version.
+
