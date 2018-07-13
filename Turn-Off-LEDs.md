@@ -25,7 +25,7 @@ As mentioned in [Issue #184](https://github.com/ccrisan/motioneyeos/issues/184) 
 
 # Disabling Ethernet LEDs
 
-For Raspberry Pi 3B+:
+For Raspberry Pi 3B+, set these values in your `/boot/config.txt`:
 
 ```
 # Disable the Ethernet LEDs.
@@ -33,7 +33,7 @@ dtparam=eth_led0=14
 dtparam=eth_led1=14
 ```
 
-For other Raspberry Pi models:
+For other Raspberry Pi models, add this command to your `/data/etc/userinit.sh`:
 
 ```
 lan951x-led-ctl --fdx=0 --lnk=0 --spd=0
