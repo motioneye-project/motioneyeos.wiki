@@ -1,32 +1,50 @@
-As mentioned in Issue #184.
+# Disabling ACT and PWR LEDs
 
-Set these values in your /boot/config.txt
+Remount boot as read-write, then set these values in your `/boot/config.txt`
 
+```
+# Disable the ACT LED.
+dtparam=act_led_trigger=none
+dtparam=act_led_activelow=off
 
-    # Disable the ACT LED.
-    dtparam=act_led_trigger=none
-    dtparam=act_led_activelow=off
-
-    # Disable the PWR LED.
-    dtparam=pwr_led_trigger=none
-    dtparam=pwr_led_activelow=off
-
+# Disable the PWR LED.
+dtparam=pwr_led_trigger=none
+dtparam=pwr_led_activelow=off
+```
 
 For Raspberry Pi Zero:
 
-    # Disable the ACT LED.
-    dtparam=act_led_trigger=none
-    dtparam=act_led_activelow=on
+```
+# Disable the ACT LED.
+dtparam=act_led_trigger=none
+dtparam=act_led_activelow=on
+```
 
+As mentioned in [Issue #184](https://github.com/ccrisan/motioneyeos/issues/184) and [Issue #832](https://github.com/ccrisan/motioneyeos/issues/832)
+
+
+# Disabling Ethernet LEDs
 
 For Raspberry Pi 3B+:
 
-    # Disable the Ethernet LEDs.
-    dtparam=eth_led0=14
-    dtparam=eth_led1=14
+```
+# Disable the Ethernet LEDs.
+dtparam=eth_led0=14
+dtparam=eth_led1=14
+```
+
+For other Raspberry Pi models:
+
+```
+lan951x-led-ctl --fdx=0 --lnk=0 --spd=0
+```
+
+Please note that `lan951x-led-ctl` has not made its way to a stable release yet. You will have to use the nightly-dev for now.
+
+More info in [Issue #1528](https://github.com/ccrisan/motioneyeos/issues/1528).
 
 
-As mentioned in [Issue #184](https://github.com/ccrisan/motioneyeos/issues/184) and [Issue #832](https://github.com/ccrisan/motioneyeos/issues/832)
+# Remounting boot as writable
 
 Please note that the `boot` partition is mounted as _**read-only**_ by default. If you want to make changes to it, you'll have to remount it as read-write first.
 
