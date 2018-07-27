@@ -1,9 +1,8 @@
-### Banana PI
+### Banana PI M1
 
-* [board home page](http://www.bananapi.org/p/product.html)
+* [board home page](http://www.banana-pi.org/m1.html)
 * latest version: [20180627](https://github.com/ccrisan/motioneyeos/releases/download/20180627/motioneyeos-bananapi-20180627.img.xz)
 * kernel: 4.4 (vanilla)
-
 
 ### Nano Pi Neo2
 
