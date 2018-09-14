@@ -199,7 +199,7 @@ See [[Reporting An Issue|Reporting-An-Issue]].
 
 #### How do I overlay output from a command (e.g. CPU temp) on the live image?
 
-It is possible to add a custom overlay text on the live image view (not saved images or movies). There is a description on how this cane be done on [Motion's project page](https://github.com/ccrisan/motioneye/wiki/Monitoring-Commands) Note that you will need to ssh into the motionEyeOS box thus need to have some Linux skills.
+It is possible to add a custom overlay text on the live image view (not saved images or movies). There is a description on how this can be done on [Motion's project page](https://github.com/ccrisan/motioneye/wiki/Monitoring-Commands) Note that you will need to ssh into the motionEyeOS box thus need to have some Linux skills.
 
 #### Can I install &lt;some package&gt;?
 
