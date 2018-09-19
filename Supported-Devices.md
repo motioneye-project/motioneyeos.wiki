@@ -28,7 +28,7 @@
 * latest version: [20180627](https://github.com/ccrisan/motioneyeos/releases/download/20180627/motioneyeos-odroidc2-20180627.img.xz)
 * kernel: 3.14 (hardkernel)
 
-### Odroid XU4/HC1/HC2/MC1
+### Odroid XU4/XU4Q/HC1/HC2/MC1
 
 * [board home page](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G143452239825)
 * latest version: [20180627](https://github.com/ccrisan/motioneyeos/releases/download/20180627/motioneyeos-odroidxu4-20180627.img.xz)
