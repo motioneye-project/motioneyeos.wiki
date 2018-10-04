@@ -30,7 +30,7 @@
     * [Why doesn't `sudo` work?](#why-doesnt-sudo-work)
     * [Why do I get *Read-only file system* when trying to edit a file?](#why-do-i-get-read-only-file-system-when-trying-to-edit-a-file)
 * [Board-specific](#board-specific)
-    * [Orange Pi: why isn't the official camera module recognized?](orange-pi-why-isnt-the-official-camera-module-recognized)
+    * [Orange Pi: why isn't the official camera module recognized?](#orange-pi-why-isnt-the-official-camera-module-recognized)
 * [Various](#various)
     * [What ports do I have to open in my firewall?](#what-ports-do-i-have-to-open-in-my-firewall)
     * [I am getting only white-on-black text on my monitor. Where is my UI?](#i-am-getting-only-white-on-black-text-on-my-monitor-where-is-my-ui)
