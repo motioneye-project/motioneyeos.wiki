@@ -29,6 +29,8 @@
     * [I can't seem to find `apt-get` or any other package manager. What gives?](#i-cant-seem-to-find-apt-get-or-any-other-package-manager-what-gives)
     * [Why doesn't `sudo` work?](#why-doesnt-sudo-work)
     * [Why do I get *Read-only file system* when trying to edit a file?](#why-do-i-get-read-only-file-system-when-trying-to-edit-a-file)
+* [Board-specific](#board-specific)
+    * [Orange Pi: why isn't the official camera module recognized?](orange-pi-why-isnt-the-official-camera-module-recognized)
 * [Various](#various)
     * [What ports do I have to open in my firewall?](#what-ports-do-i-have-to-open-in-my-firewall)
     * [I am getting only white-on-black text on my monitor. Where is my UI?](#i-am-getting-only-white-on-black-text-on-my-monitor-where-is-my-ui)
@@ -168,6 +170,16 @@ Both the *boot* and the *root* partitions are mounted read-only to prevent files
 
     mount -o remount,rw /
     mount -o remount,rw /boot
+
+## Board-specific
+
+#### Orange Pi: why isn't the official camera module recognized?
+
+The driver for the official camera module is present only in the old (legacy) 3.4 kernel. motionEyeOS uses the new 4.x kernel for which nobody has yet managed to port this driver. Reasons why we do not use the legacy kernel include:
+
+ * it's an old kernel version that is no longer supported
+ * there are many compatibility issues with newer libraries, compilers and various software components
+ * there is no single recommended Orange Pi kernel source tree, making it hard to choose one
 
 ## Various
 
