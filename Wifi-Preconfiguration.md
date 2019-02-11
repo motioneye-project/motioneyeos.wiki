@@ -2,6 +2,8 @@ Preconfiguring wifi is useful for loading wifi credentials into a device that do
 
 Wifi can only be preconfigured **_before_** the first time device boots i.e. `/boot/wpa_supplicant.conf` is only read **_once_** the first time device boots up. If you have booted the device with no `wpa_supplicant.conf` file or invalid `wpa_supplicant.conf` file, then you'll need to either reflash the SD card or overwrite the `/data/etc/wpa_supplicant.conf` file.
 
+Note: Starting from version **_20190119_**, Wifi configuration will be read **_every time_** the device boots up i.e. existing Wifi configuration will be overwritten if `/boot/wpa_supplicant.conf` exists. This means there is no need to reflash the SD card if you did not get the `/boot/wpa_supplicant.conf` correct the first time.
+
 ## From Windows
 Things you will need first:
 - [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/files/latest/download)
