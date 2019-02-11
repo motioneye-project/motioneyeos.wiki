@@ -40,4 +40,4 @@ Do not attempt to update from versions prior to 201901119 automatically! Due to 
 
         fwupdate upgrade 20190119  # do not try other versions!
 
-10. Assuming a successful upgrade to 20190119, you can how upgrade to higher versions using usual methods.
+10. Assuming a successful upgrade to 20190119, you can now upgrade to higher versions using usual methods.
