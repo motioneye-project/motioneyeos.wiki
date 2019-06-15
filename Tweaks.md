@@ -71,7 +71,7 @@ The *crontab* file is initially empty. After adding your crontab lines, hit `Ctr
 
 For example, the following line updates the IP address on [freedns.afraid.org](http://freedns.afraid.org) dynamic DNS service, every 5 minutes:
 
-    3,8,13,18,23,28,33,38,43,48,53,58 * * * * sleep 20 ; curl -S "http://freedns.afraid.org/dynamic/update.php?Rry68SBhp93GbgzL7T57FEb6kK9djtvjXGTDEADBEEF=" >> /var/log/dyndns.log 2>&1 &
+    3-59/5 * * * * sleep 20; curl -S "http://freedns.afraid.org/dynamic/update.php?Rry68SBhp93GbgzL7T57FEb6kK9djtvjXGTDEADBEEF=" >> /var/log/dyndns.log 2>&1 &
 
 ### Loading Custom Modules At Startup
 
