@@ -18,6 +18,7 @@
     * [[os.conf|https://github.com/ccrisan/thingos/wiki/os.conf]]
     * [[static_ip.conf|https://github.com/ccrisan/thingos/wiki/static_ip.conf]]
     * [[watch.conf|https://github.com/ccrisan/thingos/wiki/watch.conf]]
+    * [[wpa_supplicant.conf|https://github.com/ccrisan/thingos/wiki/wpa_supplicant.conf]]
 * [[FAQ|FAQ]]
 * [[Howtos|Howtos]]
     * [[Synchronize with Google Drive|Synchronize with Google Drive]]
