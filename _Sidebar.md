@@ -12,6 +12,7 @@
     * [[WiFi Access Point|WiFi-Access-Point]]
     * [[Tweaks|Tweaks]]
     * [[date.conf|https://github.com/ccrisan/thingos/wiki/date.conf]]
+    * [[dtoverlays|https://github.com/ccrisan/thingos/wiki/dtoverlays]]
     * [[modprobe.conf|https://github.com/ccrisan/thingos/wiki/modprobe.conf]]
     * [[modules|https://github.com/ccrisan/thingos/wiki/modules]]
     * [[motioneye.conf|motioneye.conf]]
