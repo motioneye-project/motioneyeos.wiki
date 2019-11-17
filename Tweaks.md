@@ -3,7 +3,6 @@
 
  * [Partition Layout](#partition-layout)
  * [Manually Editing Network Configuration](#manually-editing-network-configuration)
- * [Tweaking motionEye](#tweaking-motioneye)
  * [Tweaking motion](#tweaking-motion)
  * [Adding Custom Startup Commands](#adding-custom-startup-commands)
  * [Running Commands At Regular Intervals (Cron Support)](#running-commands-at-regular-intervals-cron-support)
@@ -42,10 +41,6 @@ Here's an example of a `static_ip.conf` file:
 	static_ip="192.168.0.3/24"
 	static_gw="192.168.0.1"
 	static_dns="8.8.8.8"
-
-### Tweaking motionEye
-
-motionEye is installed at `/programs/motioneye`, on the *root* partition. After remounting the root partition read-write, you can edit `/programs/motioneye/settings.py` and its startup script, `/etc/init.d/S85motioneye`. If you want to override a setting and make it persistent across updates, add it to `/data/etc/motioneye.conf` (following the file format and syntax).
 
 ### Tweaking motion
 
