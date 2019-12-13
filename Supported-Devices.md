@@ -44,16 +44,22 @@
 
 * [board home page](http://www.raspberrypi.org)
 * latest version: [20190911](https://github.com/ccrisan/motioneyeos/releases/download/20190911/motioneyeos-raspberrypi-20190911.img.xz)
-* kernel: 4.14 (raspbian)
+* kernel: 4.19 (raspbian)
 
 ### Raspberry PI 2
 
 * [board home page](http://www.raspberrypi.org)
 * latest version: [20190911](https://github.com/ccrisan/motioneyeos/releases/download/20190911/motioneyeos-raspberrypi2-20190911.img.xz)
-* kernel: 4.14 (raspbian)
+* kernel: 4.19 (raspbian)
 
 ### Raspberry PI 3 (B, B+, A+, Compute Module 3)
 
 * [board home page](http://www.raspberrypi.org)
 * latest version: [20190911](https://github.com/ccrisan/motioneyeos/releases/download/20190911/motioneyeos-raspberrypi3-20190911.img.xz)
-* kernel: 4.14 (raspbian)
+* kernel: 4.19 (raspbian)
+
+### Raspberry PI 4
+
+* [board home page](http://www.raspberrypi.org)
+* latest version: [20190911](https://github.com/ccrisan/motioneyeos/releases/download/20190911/motioneyeos-raspberrypi3-20190911.img.xz)
+* kernel: 4.19 (raspbian)
