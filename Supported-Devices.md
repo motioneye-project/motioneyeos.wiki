@@ -61,5 +61,5 @@
 ### Raspberry PI 4
 
 * [board home page](http://www.raspberrypi.org)
-* latest version: [20190911](https://github.com/ccrisan/motioneyeos/releases/download/20190911/motioneyeos-raspberrypi3-20190911.img.xz)
+* latest version: [20190911](https://github.com/ccrisan/motioneyeos/releases/download/20190911/motioneyeos-raspberrypi4-20190911.img.xz)
 * kernel: 4.19 (raspbian)
