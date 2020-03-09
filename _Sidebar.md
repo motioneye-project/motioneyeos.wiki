@@ -1,17 +1,17 @@
-[Home](https://github.com/ccrisan/motioneyeos/wiki)
+#### [Home](https://github.com/ccrisan/motioneyeos/wiki)
 
-[[Features|Features]]
+#### [[Features|Features]]
 
-[[Screenshots|Screenshots]]
+#### [[Screenshots|Screenshots]]
 
-[[Supported Devices|Supported-Devices]]
+#### [[Supported Devices|Supported-Devices]]
 
-[[Hardware Requirements|Hardware-Requirements]]
+#### [[Hardware Requirements|Hardware-Requirements]]
 
-[[Installation|Installation]]
+#### [[Installation|Installation]]
  * [[Wifi Preconfiguration|Wifi Preconfiguration]]
  
-[[Configuration|Configuration]]
+#### [[Configuration|Configuration]]
  * [[Usage Scenarios|Usage-Scenarios]]
  * [[Fast Network Camera|Fast-Network-Camera]]
  * [[Action Buttons|Action-Buttons]]
@@ -27,22 +27,22 @@
  * [[watch.conf|https://github.com/ccrisan/thingos/wiki/watch.conf]]
  * [[wpa_supplicant.conf|https://github.com/ccrisan/thingos/wiki/wpa_supplicant.conf]]
  
-[[FAQ|FAQ]]
+#### [[FAQ|FAQ]]
 
-[[Howtos|Howtos]]
+#### [[Howtos|Howtos]]
  * [[Synchronize with Google Drive|Synchronize with Google Drive]]
  * [[Turn off the LEDS|Turn Off LEDs]]
  * [[Set up a working schedule|Set up a working schedule]]
  * [[SSH Client On motionEyeOS|SSH-Client-On-motionEyeOS]]
  
-[[Reporting An Issue|Reporting-An-Issue]]
+#### [[Reporting An Issue|Reporting-An-Issue]]
  * [[Report Motion Issue|Report Motion Issue]]
  
-[[Known Issues|Known-Issues]]
+#### [[Known Issues|Known-Issues]]
 
-[[Troubleshooting|Troubleshooting]]
+#### [[Troubleshooting|Troubleshooting]]
  * [[Raspberry PI Model A (Plus) And Zero|Troubleshooting-Raspberry-PI-Models-A-(Plus)-And-Zero]]
 
-[[Building From Source|Building-From-Source]]
+#### [[Building From Source|Building-From-Source]]
  * [[Branches]]
  
