@@ -66,7 +66,9 @@ Just edit `/data/etc/os.conf` and set the [`os_networkless`](https://github.com/
 
 #### Can motionEyeOS be ported to [insert-your-board-here]?
 
-I don't buy boards just to port motionEyeOS on them. If you really want me to *try* to port motionEyeOS to your favorite board, feel free to send me one and I'll do my best to make motionEyeOS run on it. Also please note that I won't return it to you, given that once motionEyeOS is available for that platform, I'll use it to test new builds.
+~I don't buy boards just to port motionEyeOS on them. If you really want me to *try* to port motionEyeOS to your favorite board, feel free to send me one and I'll do my best to make motionEyeOS run on it. Also please note that I won't return it to you, given that once motionEyeOS is available for that platform, I'll use it to test new builds.~
+
+Currently there are no plans to add support for new boards.
 
 ## Options & Configuration 
 
