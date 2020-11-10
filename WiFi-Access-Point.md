@@ -30,6 +30,11 @@ To activate the access point mode on your motionEyeOS you'll need to complete th
         ieee80211n=1
         ieee80211ac=1
 
+If you are using a motionEyeOS newer than 20200203 (including dev versions), you need to change the line:<br/><br/>
+     interface=wlan0<br/>
+     to<br/>
+     interface=ap0<br/>
+
 2. Enable `dnsmasq`
 
     The `dnsmasq` acts as a DHCP server, offering your connected clients an IP configuration. It is automatically started if you provide a `dnsmasq.conf` file. This needs to be placed on the boot partition **before the first boot**, as it will be copied on the data partition and used thereafter.
@@ -39,6 +44,14 @@ To activate the access point mode on your motionEyeOS you'll need to complete th
         interface=wlan0
         dhcp-range=192.168.27.50,192.168.27.150,24h
         dhcp-leasefile=/data/dnsmasq.leases
+
+If you are using a motionEyeOS newer than 20200203 (including dev versions), you need to change the line:<br/><br/>
+     interface=wlan0<br/>
+     to<br/>
+     interface=ap0<br/>  
+
+It is recommended to use the files [[static_ip.conf|https://github.com/ccrisan/thingos/wiki/static_ip.conf]] and [[os.conf|https://github.com/ccrisan/thingos/wiki/os.conf]] also.
+
 
 ### More Reference
 
