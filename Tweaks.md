@@ -44,7 +44,7 @@ Here's an example of a `static_ip.conf` file:
 
 ### Tweaking motion
 
-The main motion daemon is (re)started automatically by motionEye when required; it is not started at boot by any init script. The configuration files used by motions can be found at `/data/etc/motion.conf` and `/data/etc/thread-x.conf`, where `x` is the camera number (starting at 1).
+The main motion daemon is (re)started automatically by motionEye when required; it is not started at boot by any init script. The configuration files used by motions can be found at `/data/etc/motion.conf` and `/data/etc/thread-x.conf` (`/data/etc/camera-x.conf` in newer versions of motionEyeOS), where `x` is the camera number (starting at 1). 
 
 You can make changes to these files as you please, but keep in mind that various options corresponding to the settings found in the UI settings panel will be overwritten when applying settings in the UI. However configuration variables that are not covered by the UI are left untouched when settings are applied.
 
