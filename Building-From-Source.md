@@ -2,6 +2,13 @@ If you want to compile the latest GIT version, you need a computer running Linux
 
 1. make sure your system meets the [BuildRoot requirements](http://buildroot.uclibc.org/downloads/manual/manual.html#requirement)
 
+        apt install sed make binutils build-essential gcc g++ bash patch gzip \
+        bzip2 perl tar cpio unzip rsync file bc cvs git mercurial rsync ssh subversion dosfstools
+
+Install menuconfig tools:
+        
+        apt-get install libncurses5-dev libncursesw5-dev 
+
 2. clone the repository and change the current directory:
     
         git clone --depth 1 https://github.com/ccrisan/motioneyeos.git motioneyeos
@@ -9,7 +16,7 @@ If you want to compile the latest GIT version, you need a computer running Linux
 
 3. optionally make your changes to the package selection and buildroot configuration:
 
-        ./build.sh [board] xconfig
+        ./build.sh [board] menuconfig
 
 4. build the OS for your board:
 
