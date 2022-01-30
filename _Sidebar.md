@@ -24,7 +24,7 @@
  * [[motioneye.conf|motioneye.conf]]
  * [[os.conf|https://github.com/ccrisan/thingos/wiki/os.conf]]
  * [[static_ip.conf|https://github.com/ccrisan/thingos/wiki/static_ip.conf]]
- * [[watch.conf|https://github.com/ccrisan/thingos/wiki/watchdog.conf]]
+ * [[watchdog.conf|https://github.com/ccrisan/thingos/wiki/watchdog.conf]]
  * [[wpa_supplicant.conf|https://github.com/ccrisan/thingos/wiki/wpa_supplicant.conf]]
  
 #### [[FAQ|FAQ]]
