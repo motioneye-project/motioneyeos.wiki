@@ -1,6 +1,6 @@
 ## What is motionEyeOS?
 
-**motionEyeOS** is a Linux distribution that turns a single-board computer into a video surveillance system. The OS is based on [BuildRoot](http://buildroot.uclibc.org/) and uses [motion](https://motion-project.github.io/) as a backend and [motionEye](https://github.com/ccrisan/motioneye/) for the frontend.
+**motionEyeOS** is a Linux distribution that turns a single-board computer into a video surveillance system. The OS is based on [BuildRoot](http://buildroot.uclibc.org/) and uses [motion](https://motion-project.github.io/) as a backend and [motionEye](https://github.com/motioneye-project/motioneye) for the frontend.
 
 Follow us on facebook: [https://www.facebook.com/motioneyeos](https://www.facebook.com/motioneyeos)
 
@@ -11,7 +11,7 @@ You can support the development of motionEyeOS by making a small donation.
 
 ## Getting Started
 
-Check out the list of [supported devices](https://github.com/ccrisan/motioneyeos/wiki/Supported-Devices) and download the OS image file that corresponds to your board.
+Check out the list of [supported devices](https://github.com/motioneye-project/motioneyeos/wiki/Supported-Devices) and download the OS image file that corresponds to your board.
 
-Then follow the [installation instructions](https://github.com/ccrisan/motioneyeos/wiki/Installation) to extract and write the image file to the SD card.
+Then follow the [installation instructions](https://github.com/motioneye-project/motioneyeos/wiki/Installation) to extract and write the image file to the SD card.
 
